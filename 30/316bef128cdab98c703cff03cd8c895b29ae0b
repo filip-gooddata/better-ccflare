@@ -1,0 +1,23 @@
+packages/load-balancer/src/strategies/__tests__/session-pace.test.ts
+  s_36fd31f49a913a::t_c3b160e4f01d48 291-299,534-540,635-649
+packages/load-balancer/src/strategies/session-pace.ts
+  s_36fd31f49a913a::t_e436d78ff2eafa 153-154,167-172,190,345,360,496-499
+packages/types/src/context.ts
+  s_36fd31f49a913a::t_6e8a58aaa04c7a 146-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "30316bef128cdab98c703cff03cd8c895b29ae0b",
+  "prompts": {},
+  "sessions": {
+    "s_36fd31f49a913a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "324fb8a8-e83b-44c7-bcdb-1a59c629cc03",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
