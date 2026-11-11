@@ -1,0 +1,51 @@
+apps/server/src/server.ts
+  s_36fd31f49a913a::t_65f575ed92770c 41-42,51-52,54,120,131-132,138-151,1725,1745-1760,1900
+packages/config/src/index.ts
+  s_36fd31f49a913a::t_c519f027c88885 149-152,612-681
+packages/config/src/session-pace-config.test.ts
+  s_36fd31f49a913a::t_6ce6b324b16418 1-85
+packages/dashboard-web/src/components/overview/RoutingCard.test.tsx
+  s_36fd31f49a913a::t_55acd5f41c04f4 147,150-151
+packages/dashboard-web/src/components/overview/RoutingCard.tsx
+  s_36fd31f49a913a::t_cc605167bf6e04 42-45
+packages/load-balancer/src/index.ts
+  s_36fd31f49a913a::t_d967fe351830bf 1,4-5,8,10-11
+packages/load-balancer/src/strategies/__tests__/session-pace.test.ts
+  s_36fd31f49a913a::t_0a00f3ac1e113e 1-698
+packages/load-balancer/src/strategies/index.ts
+  s_36fd31f49a913a::t_f61b09b7a63549 25-32
+packages/load-balancer/src/strategies/session-pace.ts
+  s_36fd31f49a913a::t_c882cdcf344ac1 1-518
+packages/providers/src/__tests__/usage-fetcher-pace-windows.test.ts
+  s_36fd31f49a913a::t_71f4169be8b0e3 1-95
+packages/providers/src/usage-fetcher.ts
+  s_36fd31f49a913a::t_9d84cabc5ccd78 4,10,249-334
+packages/proxy/src/__tests__/proxy-strategy-served-hook.test.ts
+  s_36fd31f49a913a::t_83a1fadd1e077c 1-201
+packages/proxy/src/handlers/account-selector.ts
+  s_36fd31f49a913a::t_57359a62456f5d 613
+packages/proxy/src/proxy.ts
+  s_36fd31f49a913a::t_282bd344481336 505-518,1246,1327,1474,1528
+packages/types/src/api.ts
+  s_36fd31f49a913a::t_97dd9ff0c866df 50-54
+packages/types/src/context.ts
+  s_36fd31f49a913a::t_6edbf6508928b3 140-148
+packages/types/src/strategy.ts
+  s_36fd31f49a913a::t_88f8b473b3247d 12-25,77-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "70a188de8fb1ef5cba42188f64ffa400218753ec",
+  "prompts": {},
+  "sessions": {
+    "s_36fd31f49a913a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "324fb8a8-e83b-44c7-bcdb-1a59c629cc03",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
