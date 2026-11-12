@@ -1,0 +1,23 @@
+packages/proxy/src/handlers/__tests__/limit-blocked.test.ts
+  s_dbd28f48790bc8::t_9a024954b66a3a 1-657
+packages/proxy/src/handlers/account-selector.ts
+  s_dbd28f48790bc8::t_802be1bd67e4b2 21-24,368,414,512-540,826,835-836,1160-1185,1348-1350,1380-1384
+packages/proxy/src/handlers/limit-blocked.ts
+  s_dbd28f48790bc8::t_39c036720c2014 1-208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "937ca8bd5390ee0bf40c46615d58d9edaabff343",
+  "prompts": {},
+  "sessions": {
+    "s_dbd28f48790bc8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3ed61f06-7c60-4c70-9384-43f9e5fdfd8a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
