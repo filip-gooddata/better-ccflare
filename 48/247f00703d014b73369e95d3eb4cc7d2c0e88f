@@ -1,0 +1,39 @@
+packages/forecast/src/sessions/__tests__/session-tracker.test.ts
+  s_1a14c2d397139f::t_4694366c2f89ee 94-100
+packages/load-balancer/src/strategies/__tests__/session-pace-forecast.test.ts
+  s_b3858ddbb32a31::t_eaf7d444e4e932 511-537,650-670
+packages/load-balancer/src/strategies/session-pace.ts
+  s_906c972db71880::t_91f5a4ecc5f5c5 347-348,513-528,541-544,548-556,560-561,650,654,666,728
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "48247f00703d014b73369e95d3eb4cc7d2c0e88f",
+  "prompts": {},
+  "sessions": {
+    "s_1a14c2d397139f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d16d-f85d-7172-bd7d-f69650e71789",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_906c972db71880": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5892e29b-ac59-418a-88a3-28cd104e0d2a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_b3858ddbb32a31": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e34d247e-f2a8-440d-8c57-32979d474a1f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
