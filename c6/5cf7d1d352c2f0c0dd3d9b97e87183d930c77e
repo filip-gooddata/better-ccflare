@@ -1,0 +1,29 @@
+packages/forecast/src/history/__tests__/backfill.test.ts
+  s_769418e48c7df5::t_3b4f1be7b5a047 2,659-689
+packages/forecast/src/history/backfill.ts
+  s_a74130c1c96811::t_d7b7371ab7f768 18,27-32,82-86,206-233,433,436-458,468-481
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c65cf7d1d352c2f0c0dd3d9b97e87183d930c77e",
+  "prompts": {},
+  "sessions": {
+    "s_769418e48c7df5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d17f-4b1a-7db3-96e5-c16aa50f3d7a",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_a74130c1c96811": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fb8d8e15-c0e0-40c2-baad-e055593662ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
