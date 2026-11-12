@@ -1,0 +1,33 @@
+local-ops/deploy.sh
+  s_84f33210b03e05::t_776526eae9c45b 67,73,96,98
+local-ops/exercise.sh
+  s_4a99ba4331d8db::t_080bfc97fd1e64 58-64,305-330,401,429-437
+local-ops/pace-lib.sh
+  s_84f33210b03e05::t_74ba8e45f489da 29,90,92-93,102-104,106,109-111,113-122,162-168,388
+local-ops/rollback.sh
+  s_84f33210b03e05::t_5ee452ab9fa85f 31,36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1170dc381c6bc0a73816bd544465102446565d1c",
+  "prompts": {},
+  "sessions": {
+    "s_4a99ba4331d8db": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "181ed3de-8c17-4436-bb78-c323dc3920b8",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_84f33210b03e05": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "239a119e-83c3-497c-b994-0d04d02ba65c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
