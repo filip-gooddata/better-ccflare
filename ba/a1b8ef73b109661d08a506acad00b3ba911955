@@ -1,0 +1,31 @@
+packages/forecast/src/prewarm/__tests__/scheduler.test.ts
+  s_926e1031960686::t_d4eecf5b1229f3 5,507-616
+packages/forecast/src/prewarm/scheduler.ts
+  s_926e1031960686::t_7e0dbf2b77d31e 16-21,62-63,106-126,133,135,141,168-173,185-188,210-214,252-254,283,304-305,309
+packages/forecast/src/prewarm/README.md
+  s_4a74bba389a7d5::t_19e9abd3fb20db 11-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "baa1b8ef73b109661d08a506acad00b3ba911955",
+  "prompts": {},
+  "sessions": {
+    "s_4a74bba389a7d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d170-79d9-72f1-9382-d718c83c1631",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_926e1031960686": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4136f33-59aa-4ec0-bf7a-220c486fcfeb",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
