@@ -1,0 +1,19 @@
+packages/forecast/src/history/index.ts
+  s_4bea846fb8bd9a::t_72d4d8b09605ef 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6cc6ae14606acd233278fdf25eec67155d2242b7",
+  "prompts": {},
+  "sessions": {
+    "s_4bea846fb8bd9a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8ebf236d-2998-4be7-bc87-d94fd68d8098",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
