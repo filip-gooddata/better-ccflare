@@ -1,0 +1,43 @@
+packages/database/src/repositories/__tests__/forecast-demand.repository.test.ts
+  s_40217d104b5c12::t_4a2b3a65a4da7a 264-322
+packages/database/src/repositories/forecast-demand.repository.ts
+  s_89fb2498152b35::t_32eb02b9e250be 1,4-5,122-124,129,137-150,154-156,160-164
+packages/forecast/src/history/__tests__/store.test.ts
+  s_40217d104b5c12::t_7d90ceddc20861 19,331-361
+packages/forecast/src/history/index.ts
+  s_5494ba434aa9b5::t_689403d5bf907a 12
+packages/forecast/src/history/proxy-demand.ts
+  s_40217d104b5c12::t_6b814a5b6e558d 7-8,24-25,32-34,73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9d7f2184ef96e6df59f26d51c10cd00962a061a2",
+  "prompts": {},
+  "sessions": {
+    "s_40217d104b5c12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d173-cbc9-7ad3-8ed9-db9d4f75d82d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_5494ba434aa9b5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "937ce07e-7f72-4822-99b0-52d9992bc661",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_89fb2498152b35": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ec26ade-1a0a-4e59-9bd0-8258b3d9cc62",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
