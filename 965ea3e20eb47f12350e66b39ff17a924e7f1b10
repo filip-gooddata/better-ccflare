@@ -1,0 +1,53 @@
+local-ops/exercise.sh
+  s_e633afbe988eca::t_7940756950fb20 1-350,359,363,367,374,380,383,395,399
+  s_e633afbe988eca::t_96c40ca2ffbd68 351-353,356-358
+  s_e633afbe988eca::t_45cd765ec03f3b 360-362
+  s_e633afbe988eca::t_e009d844b40e20 364-366
+  s_e633afbe988eca::t_95335365bf2374 368-373
+  s_e633afbe988eca::t_f2834fdb288e0d 375-379
+  s_e633afbe988eca::t_ae24d6bab58ee6 381-382
+  s_e633afbe988eca::t_506f8f5d7e2413 384-386,392-394
+  s_e633afbe988eca::t_e1fffb66fd0b44 396-398
+  s_e633afbe988eca::t_9098d64d047fa1 400-402
+  s_128b8ee8618ca7::t_24f69a0e89522f 354-355,387-391,403-406
+local-ops/deploy.sh
+  s_4a99ba4331d8db::t_3c50879b8c34d5 1-218,220,224,228,236
+  s_4a99ba4331d8db::t_02686813a73867 219
+  s_4a99ba4331d8db::t_511dd3f5474d9c 221-223
+  s_4a99ba4331d8db::t_de600db91fa6ac 225-227
+  s_4a99ba4331d8db::t_99987b23a802e9 229-231,233-235
+  s_4a99ba4331d8db::t_39013170f960be 237-239
+  s_128b8ee8618ca7::t_dda0c5f7afb0c1 232,240-592
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "965ea3e20eb47f12350e66b39ff17a924e7f1b10",
+  "prompts": {},
+  "sessions": {
+    "s_128b8ee8618ca7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "afb4b75e-6253-48d8-bf64-569cab4cc0c1",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_4a99ba4331d8db": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "181ed3de-8c17-4436-bb78-c323dc3920b8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_e633afbe988eca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cb6d-e28d-7140-a2b0-92f16de294df",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
