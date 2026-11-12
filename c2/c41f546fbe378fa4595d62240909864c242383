@@ -1,0 +1,27 @@
+packages/proxy/src/__tests__/all-limited-forward.test.ts
+  s_3ba182cf8a1fa3::t_85ae1ecba47b53 711-893
+packages/proxy/src/handlers/account-selector.ts
+  s_3ba182cf8a1fa3::t_402fa47870a29e 22,1165,1168
+packages/proxy/src/handlers/limit-blocked.ts
+  s_3ba182cf8a1fa3::t_1141f6be90b148 173-191,194-196,208-213
+packages/proxy/src/handlers/proxy-operations.ts
+  s_3ba182cf8a1fa3::t_7026f5b1afa05d 1271-1329,1336-1343,1516-1517,1521,1523,1525
+packages/proxy/src/proxy.ts
+  s_3ba182cf8a1fa3::t_2ba0e46dd3d702 53,59,1148-1153,1155-1165,1276,1359,1607-1610,1635,1637-1657,1681
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c2c41f546fbe378fa4595d62240909864c242383",
+  "prompts": {},
+  "sessions": {
+    "s_3ba182cf8a1fa3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ebc44c1-ea31-4765-8b00-41df720bbbad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
