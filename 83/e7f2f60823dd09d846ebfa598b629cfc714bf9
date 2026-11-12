@@ -1,0 +1,23 @@
+docs/routing-architecture.md
+  s_e21f1823ad526f::t_fd9bfc813d7fc8 211
+packages/proxy/src/__tests__/all-limited-forward.test.ts
+  s_e21f1823ad526f::t_64b86e6825e072 929-1062
+packages/proxy/src/handlers/account-selector.ts
+  s_e21f1823ad526f::t_551e9104f2dc91 1260-1268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "83e7f2f60823dd09d846ebfa598b629cfc714bf9",
+  "prompts": {},
+  "sessions": {
+    "s_e21f1823ad526f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "634d3f22-ff7b-424e-bcc8-39944213f1b9",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
