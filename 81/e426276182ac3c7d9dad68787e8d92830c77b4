@@ -1,0 +1,39 @@
+docs/configuration.md
+  s_906c972db71880::t_190b5d5c82398c 553
+packages/config/src/forecast-settings.test.ts
+  s_39a85934ff0427::t_11fb4d4ab99a69 316-317
+packages/config/src/forecast-settings.ts
+  s_906c972db71880::t_ad53709e808e47 229,232-235
+packages/forecast/src/contract/__tests__/validate.test.ts
+  s_906c972db71880::t_481482ec9d3c0e 192-254
+packages/forecast/src/contract/validate.ts
+  s_906c972db71880::t_9f1a52c36cd145 12-17,203,218-226,298-314,325,335,356,441-447,459-463,467-482,486-491,525-526,545-549
+packages/http-api/src/__tests__/router-forecast.test.ts
+  s_906c972db71880::t_a58bb58e6ff069 146-147,164,188-210
+packages/http-api/src/handlers/forecast.ts
+  s_906c972db71880::t_3a3ce93c4c6b7b 26-29,32,36,38-51,53-55,60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "81e426276182ac3c7d9dad68787e8d92830c77b4",
+  "prompts": {},
+  "sessions": {
+    "s_39a85934ff0427": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d176-6eac-76f1-a836-6742f8595e6d",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_906c972db71880": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5892e29b-ac59-418a-88a3-28cd104e0d2a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
