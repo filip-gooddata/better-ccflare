@@ -6,7 +6,7 @@ packages/proxy/src/proxy.ts
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.5",
-  "base_commit_sha": "b385f2ef2755f0e369cffc80ced17e6637879e30",
+  "base_commit_sha": "4281cf0fe9355eb2f14fc8d1de7a559b28470b96",
   "prompts": {},
   "sessions": {
     "s_670cc112c8f295": {
