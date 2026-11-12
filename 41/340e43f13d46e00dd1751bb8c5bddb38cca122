@@ -1,0 +1,21 @@
+docs/api-http.md
+  s_1f3dd85cd26b93::t_cba0612017a44d 699,704-713,717-726
+docs/configuration.md
+  s_1f3dd85cd26b93::t_3cedefe0bdf1bf 99,473-482,486-493
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "41340e43f13d46e00dd1751bb8c5bddb38cca122",
+  "prompts": {},
+  "sessions": {
+    "s_1f3dd85cd26b93": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9b815631-5f5d-47c7-ac54-2e7fdaa5ac36",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
