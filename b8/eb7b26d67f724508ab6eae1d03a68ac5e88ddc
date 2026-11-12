@@ -1,0 +1,19 @@
+local-ops/exercise.sh
+  s_4a99ba4331d8db::t_2163269be421ea 309-313
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b8eb7b26d67f724508ab6eae1d03a68ac5e88ddc",
+  "prompts": {},
+  "sessions": {
+    "s_4a99ba4331d8db": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "181ed3de-8c17-4436-bb78-c323dc3920b8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
