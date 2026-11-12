@@ -1,0 +1,29 @@
+packages/database/src/database-operations.ts
+  s_929a083fecb543::t_2de4f11a83377d 47,1165,1174
+packages/database/src/index.ts
+  s_929a083fecb543::t_ca42abc99bc5ba 56-59
+packages/database/src/repositories/__tests__/account-rate-limit-forward-guard.test.ts
+  s_929a083fecb543::t_a9ba27152a424f 372-494
+packages/database/src/repositories/account.repository.ts
+  s_929a083fecb543::t_f5888a5fd41fc8 23-32,313,342-374
+packages/proxy/src/handlers/__tests__/rate-limit-cooldown-preserve-streak-db.test.ts
+  s_929a083fecb543::t_4a30582089c5bc 1-131
+packages/proxy/src/handlers/rate-limit-cooldown.ts
+  s_929a083fecb543::t_10b621f9223e49 392-405,407-411,430
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "edaf3fd2d905530c546568cd5f98d1be328d32d1",
+  "prompts": {},
+  "sessions": {
+    "s_929a083fecb543": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "20aee7fd-0fa0-482f-8a92-3eccfb4cbc94",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
