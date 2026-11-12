@@ -1,0 +1,21 @@
+packages/forecast/src/history/__tests__/backfill.test.ts
+  s_a74130c1c96811::t_5151a4ad8ed550 17,604-611,615-686
+packages/forecast/src/history/backfill.ts
+  s_a74130c1c96811::t_8656c8e30860d6 75-76,111,166-168,170-174,177,182-190,192,293-297,355-356,363,390-418,420-424
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9e1153c59742b50725c6c868bc055cc6aef8fa62",
+  "prompts": {},
+  "sessions": {
+    "s_a74130c1c96811": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fb8d8e15-c0e0-40c2-baad-e055593662ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
