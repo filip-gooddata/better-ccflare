@@ -1,0 +1,29 @@
+packages/forecast/src/contract/__tests__/validate.test.ts
+  s_89fb2498152b35::t_a185d9aee05ee6 198-211
+packages/forecast/src/contract/validate.ts
+  s_906c972db71880::t_e47d0ad944018b 478-482
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7bc8be522b166f762450eb136e6f683dfa3c0605",
+  "prompts": {},
+  "sessions": {
+    "s_89fb2498152b35": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ec26ade-1a0a-4e59-9bd0-8258b3d9cc62",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_906c972db71880": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5892e29b-ac59-418a-88a3-28cd104e0d2a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
