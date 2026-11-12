@@ -1,0 +1,51 @@
+bun.lock
+  s_ee95890ec242dc::t_3fed89cdcc5c3f 158-164,389-390,899-900
+packages/forecast/README.md
+  s_ee95890ec242dc::t_a3d5736ef57c37 1-22
+packages/forecast/package.json
+  s_ee95890ec242dc::t_9ab041a9106ff6 1-15
+packages/forecast/src/__tests__/dependency.test.ts
+  s_ee95890ec242dc::t_96036810972fd4 1-6
+packages/forecast/src/__tests__/time.test.ts
+  s_ee95890ec242dc::t_b386a835dd544f 1-157
+packages/forecast/src/__tests__/units.test.ts
+  s_ee95890ec242dc::t_7b3f541e9d15e3 1-187
+packages/forecast/src/contract/index.ts
+  s_ee95890ec242dc::t_a4af9ebb6a88e9 1
+packages/forecast/src/engine/index.ts
+  s_ee95890ec242dc::t_270b6ba3a1b97a 1
+packages/forecast/src/history/index.ts
+  s_ee95890ec242dc::t_8dd0334858dec7 1
+packages/forecast/src/index.ts
+  s_ee95890ec242dc::t_a6705152ed33f3 1-9
+packages/forecast/src/prewarm/index.ts
+  s_ee95890ec242dc::t_549f9368129253 1
+packages/forecast/src/service/index.ts
+  s_ee95890ec242dc::t_33d6e447e9ded8 1
+packages/forecast/src/sessions/index.ts
+  s_ee95890ec242dc::t_a55140081449aa 1
+packages/forecast/src/time.ts
+  s_ee95890ec242dc::t_553934fa27926c 1-157
+packages/forecast/src/types.ts
+  s_ee95890ec242dc::t_b10ea8e8b0be6a 1-363
+packages/forecast/src/units.ts
+  s_ee95890ec242dc::t_5322075c38cadc 1-72
+packages/forecast/tsconfig.json
+  s_ee95890ec242dc::t_4bb7335d43d566 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1391a4daf686cb0afee6444324c0d48778998ed2",
+  "prompts": {},
+  "sessions": {
+    "s_ee95890ec242dc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "de62f237-7cb0-4560-a77c-a705679d3dc1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
