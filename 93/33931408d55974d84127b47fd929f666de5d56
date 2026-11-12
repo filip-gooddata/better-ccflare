@@ -1,0 +1,25 @@
+packages/database/src/repositories/__tests__/account-rate-limit-forward-guard.test.ts
+  s_b6629cc34b945d::t_4fa1bbd4170dba 494-525
+packages/database/src/repositories/account.repository.ts
+  s_b6629cc34b945d::t_d978b2d4ea23a4 349,354-356,369
+packages/load-balancer/src/strategies/__tests__/session-pace-all-limited.test.ts
+  s_b6629cc34b945d::t_ebca1c4a9aaed6 226-241
+packages/load-balancer/src/strategies/session-pace.ts
+  s_b6629cc34b945d::t_e7a5648afaf01b 693-695
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9333931408d55974d84127b47fd929f666de5d56",
+  "prompts": {},
+  "sessions": {
+    "s_b6629cc34b945d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2930de71-5f04-43bb-97af-3e30380c90e8",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
