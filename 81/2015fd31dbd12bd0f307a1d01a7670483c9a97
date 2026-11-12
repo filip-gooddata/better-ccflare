@@ -1,0 +1,57 @@
+apps/server/src/server.ts
+  s_1f3dd85cd26b93::t_3c478e4d38e91c 37,95-99,103-107,1402-1404,1575-1576
+apps/server/src/strategy.test.ts
+  s_3f6780bc153a47::t_e37329462152b5 1-326
+apps/server/src/strategy.ts
+  s_2b423c039ae4fc::t_51f160042a8022 1-81
+packages/dashboard-web/src/api.ts
+  s_2b423c039ae4fc::t_09d07107aae24b 27,1740,1747
+packages/http-api/src/handlers/config.ts
+  s_2b423c039ae4fc::t_5e5c936ae8c193 29-33,47,94-98,101-103
+packages/http-api/src/index.ts
+  s_1f3dd85cd26b93::t_c7cd30e288a1c5 5
+packages/http-api/src/router.ts
+  s_2b423c039ae4fc::t_6fb639b18bf9ae 248
+packages/load-balancer/src/index.ts
+  s_1f3dd85cd26b93::t_f2d0526706eb4f 4
+packages/load-balancer/src/strategies/index.ts
+  s_1f3dd85cd26b93::t_64cdfdca5bacc1 27
+packages/load-balancer/src/strategies/session-pace.ts
+  s_1f3dd85cd26b93::t_4a89d9fa630275 56
+packages/types/src/api.ts
+  s_1f3dd85cd26b93::t_07e2ad31754b58 92-113
+packages/types/src/context.ts
+  s_2b423c039ae4fc::t_4e4b390334b3ca 9,54-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "812015fd31dbd12bd0f307a1d01a7670483c9a97",
+  "prompts": {},
+  "sessions": {
+    "s_1f3dd85cd26b93": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9b815631-5f5d-47c7-ac54-2e7fdaa5ac36",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_2b423c039ae4fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf85-0fd9-7a62-a992-1a31a6f372e0",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_3f6780bc153a47": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "19d5e523-b2d8-472f-b788-9e37485e35cf",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
