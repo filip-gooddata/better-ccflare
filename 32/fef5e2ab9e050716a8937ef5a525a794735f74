@@ -1,0 +1,31 @@
+packages/proxy/src/__tests__/usage-collector-served-usage.test.ts
+  s_a062616b20438c::t_cfe63a21582107 1-338
+packages/proxy/src/proxy.ts
+  s_d3fd539fad3f1d::t_20a85bbc443d99 75,138-142,145,147,154-156
+packages/proxy/src/usage-collector.ts
+  s_a062616b20438c::t_e0edc5ac1d2466 51-54,82-103,223-249,285,338,435,513,543-547,837-838,1178-1218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "32fef5e2ab9e050716a8937ef5a525a794735f74",
+  "prompts": {},
+  "sessions": {
+    "s_a062616b20438c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "492f112c-f85b-4c6d-b667-aec477673221",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_d3fd539fad3f1d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d164-f1a9-7200-ade3-b4545119eb76",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
