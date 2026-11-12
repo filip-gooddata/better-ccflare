@@ -6,7 +6,7 @@ packages/forecast/src/history/backfill.ts
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.5",
-  "base_commit_sha": "c65cf7d1d352c2f0c0dd3d9b97e87183d930c77e",
+  "base_commit_sha": "ecee01d04c1c28d965d18e21958c4331abde54f0",
   "prompts": {},
   "sessions": {
     "s_769418e48c7df5": {
