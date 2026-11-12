@@ -1,0 +1,29 @@
+packages/proxy/src/__tests__/usage-collector-served-usage.test.ts
+  s_a062616b20438c::t_b0ddbe0463e5ae 302-344
+packages/proxy/src/usage-collector.ts
+  s_5494ba434aa9b5::t_945230619aece0 55-56,252-267,299,353,378,413,445,1215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0fb1ef90f4256df9601960b9f25215ff2182d49e",
+  "prompts": {},
+  "sessions": {
+    "s_5494ba434aa9b5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "937ce07e-7f72-4822-99b0-52d9992bc661",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_a062616b20438c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "492f112c-f85b-4c6d-b667-aec477673221",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
