@@ -1,0 +1,25 @@
+packages/forecast/src/engine/__tests__/days.test.ts
+  s_9e5fa9d72182b2::t_4f1773ead2dab7 224-240
+packages/forecast/src/engine/__tests__/scenarios.test.ts
+  s_9e5fa9d72182b2::t_97be517f736045 471-498
+packages/forecast/src/engine/days.ts
+  s_9e5fa9d72182b2::t_60c941e5b166d7 30-33
+packages/forecast/src/engine/scenarios.ts
+  s_9e5fa9d72182b2::t_f20d34d6a4c3de 160-167,213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b00604b6de41e5f219cb4bac16dbbc0c10a0ab77",
+  "prompts": {},
+  "sessions": {
+    "s_9e5fa9d72182b2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0c15778f-b712-4d47-bb29-12978d668e38",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
