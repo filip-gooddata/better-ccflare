@@ -1,0 +1,29 @@
+packages/forecast/src/engine/__tests__/simulate.test.ts
+  s_ac8b900ed65281::t_f2088bbdfbe981 41-85
+packages/forecast/src/engine/simulate.ts
+  s_3d53cc36cf0c4e::t_cf3902a3f638ba 92-93,116-118,120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "55d16f23245feabafd5759cd031533cc67724a3f",
+  "prompts": {},
+  "sessions": {
+    "s_3d53cc36cf0c4e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9034cef0-511a-4d1d-9b6f-0ff11db6fbc0",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_ac8b900ed65281": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d17b-913f-7070-8c17-0a07c98efa4a",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
