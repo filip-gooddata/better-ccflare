@@ -1,0 +1,85 @@
+packages/forecast/src/engine/README.md
+  s_e21f1823ad526f::t_5dcd372773e1fe 1-68
+packages/forecast/src/engine/__tests__/calibration.test.ts
+  s_e21f1823ad526f::t_acedaa5b0d525d 1-282
+packages/forecast/src/engine/__tests__/days.test.ts
+  s_e21f1823ad526f::t_92f1cc3dd56def 1-357
+packages/forecast/src/engine/__tests__/engine.test.ts
+  s_e21f1823ad526f::t_2bcf0100cb6fa1 1-314
+packages/forecast/src/engine/__tests__/fixtures-engine.ts
+  s_e21f1823ad526f::t_13f93c01efc3a7 1-381
+packages/forecast/src/engine/__tests__/fixtures-response.ts
+  s_e21f1823ad526f::t_01e517bcf68c20 1-239
+packages/forecast/src/engine/__tests__/fixtures-sim.ts
+  s_e21f1823ad526f::t_1225dac145a3d3 1-227
+packages/forecast/src/engine/__tests__/move-cost.test.ts
+  s_e21f1823ad526f::t_b4afb0e6bff066 1-120
+packages/forecast/src/engine/__tests__/past.test.ts
+  s_e21f1823ad526f::t_ce0f6c934fb6be 1-158
+packages/forecast/src/engine/__tests__/planner.test.ts
+  s_e21f1823ad526f::t_5f77a2da967d23 1-193
+packages/forecast/src/engine/__tests__/profile.test.ts
+  s_e21f1823ad526f::t_9354a179e53e7c 1-55
+packages/forecast/src/engine/__tests__/replay-2026-11-12.test.ts
+  s_e21f1823ad526f::t_870f3de6ba8195 1-121
+packages/forecast/src/engine/__tests__/response.test.ts
+  s_e21f1823ad526f::t_b3e9eb633aabdd 1-280
+packages/forecast/src/engine/__tests__/rng.test.ts
+  s_e21f1823ad526f::t_9ce15d61cfb055 1-50
+packages/forecast/src/engine/__tests__/scenarios.test.ts
+  s_e21f1823ad526f::t_425d45376ff149 1-597
+packages/forecast/src/engine/__tests__/shared.test.ts
+  s_e21f1823ad526f::t_13ff6cccf79a1e 1-85
+packages/forecast/src/engine/__tests__/simulate.test.ts
+  s_e21f1823ad526f::t_adf36f50116083 1-383
+packages/forecast/src/engine/__tests__/stops.test.ts
+  s_e21f1823ad526f::t_7a3110bfb56279 1-280
+packages/forecast/src/engine/calibration.ts
+  s_e21f1823ad526f::t_4a7a60d4e64ae0 1-163
+packages/forecast/src/engine/days.ts
+  s_e21f1823ad526f::t_a9c31f9aa9f83b 1-153
+packages/forecast/src/engine/engine.ts
+  s_e21f1823ad526f::t_ff258109627048 1-172
+packages/forecast/src/engine/horizon.ts
+  s_e21f1823ad526f::t_a5a796662b3b45 1-33
+packages/forecast/src/engine/index.ts
+  s_e21f1823ad526f::t_c4738df51ac2bb 1-31
+packages/forecast/src/engine/model.ts
+  s_e21f1823ad526f::t_84e495d8d7bfff 1-132
+packages/forecast/src/engine/move-cost.ts
+  s_e21f1823ad526f::t_416470a71f9adb 1-29
+packages/forecast/src/engine/past.ts
+  s_e21f1823ad526f::t_4c48e80320a719 1-321
+packages/forecast/src/engine/percentile.ts
+  s_e21f1823ad526f::t_8ed1a814316d4e 1-41
+packages/forecast/src/engine/planner.ts
+  s_e21f1823ad526f::t_5ceb1b7917c815 1-466
+packages/forecast/src/engine/response.ts
+  s_e21f1823ad526f::t_96d877a1e8cf30 1-299
+packages/forecast/src/engine/rng.ts
+  s_e21f1823ad526f::t_6569530661a4f8 1-69
+packages/forecast/src/engine/scenarios.ts
+  s_e21f1823ad526f::t_47b18c8e72963a 1-308
+packages/forecast/src/engine/simulate.ts
+  s_e21f1823ad526f::t_9c89c3d3615b4b 1-640
+packages/forecast/src/engine/stops.ts
+  s_e21f1823ad526f::t_c6a2c2486bad80 1-317
+packages/forecast/src/engine/yield.ts
+  s_e21f1823ad526f::t_150bb11abda180 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d2862ef8f4ccdc2f06371ddfc669f53101069d29",
+  "prompts": {},
+  "sessions": {
+    "s_e21f1823ad526f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "634d3f22-ff7b-424e-bcc8-39944213f1b9",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
