@@ -1,0 +1,21 @@
+packages/proxy/src/__tests__/all-limited-forward.test.ts
+  s_670cc112c8f295::t_26fbb815db27a7 20,868-901
+packages/proxy/src/proxy.ts
+  s_670cc112c8f295::t_235d6a6637ad07 256-260,269-298,1188-1189,1194-1195,1198-1199,1660-1661,1721,1727-1728
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b385f2ef2755f0e369cffc80ced17e6637879e30",
+  "prompts": {},
+  "sessions": {
+    "s_670cc112c8f295": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cf67a0c7-142e-4292-ae3a-bfbaa0cf51c2",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
