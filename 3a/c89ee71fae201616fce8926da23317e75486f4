@@ -1,0 +1,19 @@
+packages/proxy/src/__tests__/family-refusal-e2e.test.ts
+  s_2d75e7a6a06723::t_bc0df1c4b8f0a1 1-752
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3ac89ee71fae201616fce8926da23317e75486f4",
+  "prompts": {},
+  "sessions": {
+    "s_2d75e7a6a06723": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fbad33f6-7111-4428-a925-7e397046eb08",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
