@@ -1,0 +1,19 @@
+packages/forecast/src/engine/__tests__/replay-2026-11-12.test.ts
+  s_9b8a65cd53741e::t_03ad8fbb4afbca 6-8,76-81,84,100-102,118-119,127-129,132,140-153,156,164,166,168-169,171,173,175-178
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0d37204f3f5a79579b762aa8fcfd8994e41d256a",
+  "prompts": {},
+  "sessions": {
+    "s_9b8a65cd53741e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3fc5a1f4-6065-4255-9835-26e5aaddac79",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
