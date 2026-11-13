@@ -1,0 +1,29 @@
+packages/proxy/src/__tests__/family-refusal-e2e.test.ts
+  s_da12f180fc96ec::t_a50e5685cec9f2 563-592
+packages/proxy/src/handlers/proxy-operations.ts
+  s_916ac112bc24f5::t_6fa19c184c2f7f 3207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6ff9317e97d13dd61017627b2abfeacf5784e727",
+  "prompts": {},
+  "sessions": {
+    "s_916ac112bc24f5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dddfbeb0-5a8f-410d-bfeb-a162570d00d2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_da12f180fc96ec": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "33a756a2-450e-45c9-a3d9-f19dd386cf9b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
