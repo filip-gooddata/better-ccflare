@@ -1,0 +1,19 @@
+packages/forecast/src/engine/__tests__/dayfactor.test.ts
+  s_50c88c6241f9d8::t_b7a03aaaf7d550 104-108,131-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4c5a89b855b7e3521c74df785001e7b77dd93389",
+  "prompts": {},
+  "sessions": {
+    "s_50c88c6241f9d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d307-ae7a-7ff0-944b-76852ec23120",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
