@@ -1,0 +1,31 @@
+packages/proxy/src/handlers/__tests__/family-refusal.test.ts
+  s_b0f5e3c385cbeb::t_5528d0ed7a08a7 269-287
+packages/proxy/src/handlers/__tests__/proxy-operations-family-refusal.test.ts
+  s_4c8797c9d10871::t_65f7bbe8d67cc7 325-348
+packages/proxy/src/handlers/family-refusal.ts
+  s_4c8797c9d10871::t_f6538d7d90b57a 132-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1aefa1e143128b4d0f772a03798d0cf423f0f915",
+  "prompts": {},
+  "sessions": {
+    "s_4c8797c9d10871": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a29c48f2-5213-4bea-aa6d-af146c70be2b",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_b0f5e3c385cbeb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d4c3-1ace-7433-b5a9-60a4b967d6ba",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
