@@ -1,0 +1,49 @@
+apps/server/src/forecast-wiring-proxy.test.ts
+  s_f0ce2d1322acd2::t_b19267bfd4fa9e 1-258
+apps/server/src/forecast-wiring.test.ts
+  s_f0ce2d1322acd2::t_dd7f4316f19c3f 1-1090
+apps/server/src/forecast-wiring.ts
+  s_f0ce2d1322acd2::t_82730bd36ff741 1-326
+apps/server/src/server.ts
+  s_f0ce2d1322acd2::t_19e9c6fb6f15da 36-39,108-112,212-213,246-248,252-274,863,1576-1593,1636,1789,1792-1794,1932,2656-2663,2751-2762
+docs/configuration.md
+  s_f0ce2d1322acd2::t_21551db4ef4c5c 146
+docs/forecast-endpoint.md
+  s_f0ce2d1322acd2::t_009f78a0466d6f 4
+docs/routing-architecture.md
+  s_f0ce2d1322acd2::t_49b1d784e0f3b3 20,304-357
+local-ops/README.md
+  s_f0ce2d1322acd2::t_40f771a1accc46 1-93
+packages/forecast/README.md
+  s_f0ce2d1322acd2::t_45345311f50347 23-44
+packages/forecast/src/service/__tests__/service.test.ts
+  s_f0ce2d1322acd2::t_03067f990c5ae7 1-872
+packages/forecast/src/service/index.ts
+  s_f0ce2d1322acd2::t_8e5eaae336c3b8 1
+packages/forecast/src/service/service.ts
+  s_f0ce2d1322acd2::t_3171aa697c8363 1-385
+packages/http-api/src/__tests__/router-forecast.test.ts
+  s_f0ce2d1322acd2::t_c49fde3caa4211 4,22-27,182,195-196,200
+packages/http-api/src/handlers/forecast.ts
+  s_f0ce2d1322acd2::t_25dc8657425970 27-29,43,47
+packages/proxy/src/index.ts
+  s_f0ce2d1322acd2::t_eb58f5d3e25c4a 124-127
+packages/proxy/src/usage-collector.ts
+  s_f0ce2d1322acd2::t_a636ca663ad84e 1591-1600
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3fb29f0fe939b58952ecba6b06d5473e09a7af15",
+  "prompts": {},
+  "sessions": {
+    "s_f0ce2d1322acd2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e8548f07-e935-411a-8b6b-18c89ec2ff83",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
