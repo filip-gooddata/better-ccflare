@@ -1,0 +1,23 @@
+packages/forecast/README.md
+  s_e192b097d39fb8::t_68000232568fa4 28-29,44
+packages/forecast/src/service/__tests__/service.test.ts
+  s_e192b097d39fb8::t_d76e127df7f245 603-610,615,705-804
+packages/forecast/src/service/service.ts
+  s_e192b097d39fb8::t_1b43c177c6975a 81,99-101,103-104,107,157,209-240,243-244,252-253,308,310,318-322,334-339,360-361,365,370-371,374-376
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d93d7144e57c580353d090895152b1c911e3aa2e",
+  "prompts": {},
+  "sessions": {
+    "s_e192b097d39fb8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2ccb9e27-4db0-4f2d-b1ed-060b28bb509d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
