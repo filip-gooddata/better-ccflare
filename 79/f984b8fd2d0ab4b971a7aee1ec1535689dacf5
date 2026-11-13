@@ -1,0 +1,31 @@
+apps/server/src/forecast-wiring.test.ts
+  s_6adff91988dc9c::t_7f93c08e9da6b0 56,201-202,208,840-880
+apps/server/src/forecast-wiring.ts
+  s_d9776471d977f3::t_a0e711d175c2e3 191-220,301-303
+apps/server/src/server.ts
+  s_d9776471d977f3::t_507dabad006ae3 108-112,2651-2658,2746-2756
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "79f984b8fd2d0ab4b971a7aee1ec1535689dacf5",
+  "prompts": {},
+  "sessions": {
+    "s_6adff91988dc9c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a8c291aa-a786-4e40-93b1-67ea6a1d1ff7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_d9776471d977f3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d251-660b-7312-8730-964cc0b20f29",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
