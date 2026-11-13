@@ -1,0 +1,31 @@
+packages/proxy/src/handlers/index.ts
+  s_78bb5e1d8204b8::t_d2498ef959d372 28-29,32-33,35-36
+packages/proxy/src/handlers/model-capacity.ts
+  s_da48368155721b::t_d5a8d28b68f735 273-370
+packages/proxy/src/index.ts
+  s_78bb5e1d8204b8::t_37311c443749f0 42,49,56,59-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3ccc78c5f2fa932b8fc9dcb3ed8f0133416f1cec",
+  "prompts": {},
+  "sessions": {
+    "s_78bb5e1d8204b8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d4d8c9bc-ea18-4c58-b857-704908493b43",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_da48368155721b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d4af-dc7d-7cf0-b511-be111ef0b3c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
