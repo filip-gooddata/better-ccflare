@@ -1,0 +1,59 @@
+docs/configuration.md
+  s_e21f1823ad526f::t_06138b534d5c36 133,539
+packages/config/src/forecast-settings.test.ts
+  s_e21f1823ad526f::t_13b8f77b56588e 49,88,114,130,142,158,202,238,253
+packages/config/src/forecast-settings.ts
+  s_e21f1823ad526f::t_9879ee098cc2b0 28,58,335
+packages/forecast/src/engine/README.md
+  s_e21f1823ad526f::t_a34f226d483f71 6-9,22-31,37-40,58,69,77-92
+packages/forecast/src/engine/__tests__/calibration.test.ts
+  s_e21f1823ad526f::t_1a60c4c5c4cba2 45
+packages/forecast/src/engine/__tests__/days.test.ts
+  s_e21f1823ad526f::t_d4a3c396a1056c 13,53,307,330-334,354-380
+packages/forecast/src/engine/__tests__/fixtures-engine.ts
+  s_e21f1823ad526f::t_f24cd477e51017 248-254,257,274-276,287,381-385,387-394
+packages/forecast/src/engine/__tests__/fixtures-response.ts
+  s_e21f1823ad526f::t_7d75ba9e83b122 60,164-170
+packages/forecast/src/engine/__tests__/fixtures-sim.ts
+  s_e21f1823ad526f::t_1e9b41a11de739 53,190
+packages/forecast/src/engine/__tests__/planner.test.ts
+  s_e21f1823ad526f::t_e436decd3cceb8 4-7,9-10,131-346
+packages/forecast/src/engine/__tests__/profile.test.ts
+  s_e21f1823ad526f::t_be111207a06eca 7-8,16-20,36-50,64-72,75
+packages/forecast/src/engine/__tests__/replay-2026-11-12.test.ts
+  s_e21f1823ad526f::t_ebd63c796c7c41 2-8,19-24,26,35-40,72-81,84,92,95,99-102,105-132,144-147,149-153,156-160,162-178
+packages/forecast/src/engine/__tests__/scenarios.test.ts
+  s_e21f1823ad526f::t_a41835a602d2e3 25,27-28,601-761
+packages/forecast/src/engine/__tests__/weekend.test.ts
+  s_e21f1823ad526f::t_1331f1569eb9ce 1-89
+packages/forecast/src/engine/days.ts
+  s_e21f1823ad526f::t_93012a1ea7f5e4 21-24,133-139,144,146,149,153-157,160-175
+packages/forecast/src/engine/engine.ts
+  s_e21f1823ad526f::t_722b0ef1fce56c 19,22,25-30,35,39,53,80-84,90,92
+packages/forecast/src/engine/model.ts
+  s_e21f1823ad526f::t_3e5348c21eff82 64-77,91,93
+packages/forecast/src/engine/planner.ts
+  s_e21f1823ad526f::t_3f9e9b5ce9dbad 40,42,44-48,52-55,59,61,119,181-184,189,210-262,339-346,356,369-380,491-499,503-505,513-553
+packages/forecast/src/engine/scenarios.ts
+  s_e21f1823ad526f::t_191827c7f1a7a7 18-25,65-128,200,222-223,228,245,247,298-299,308,337-342,378-379
+packages/forecast/src/types.ts
+  s_e21f1823ad526f::t_45c3d0edc11f98 183-184
+packages/http-api/src/__tests__/router-forecast.test.ts
+  s_e21f1823ad526f::t_d0636634a79f98 41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2a22caa91b90d809826c1f65f83327f1670f568c",
+  "prompts": {},
+  "sessions": {
+    "s_e21f1823ad526f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "634d3f22-ff7b-424e-bcc8-39944213f1b9",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
