@@ -1,0 +1,21 @@
+packages/forecast/src/prewarm/scheduler.ts
+  s_f7cffcce192bd3::t_faeb8b5cd067c3 127-141,391
+packages/forecast/src/service/service.ts
+  s_f7cffcce192bd3::t_18a1260ae73ec0 6-9,304-313,321,366
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cd07305218edc90b7330ed4d393d3939ed27156f",
+  "prompts": {},
+  "sessions": {
+    "s_f7cffcce192bd3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b8419a48-5ddc-4b90-847b-b6cbbcdf0b8a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
