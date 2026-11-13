@@ -1,0 +1,23 @@
+apps/server/src/api-guard.test.ts
+  s_19f7c30e5a97c1::t_26d352a422cfd5 94-178,261-274
+apps/server/src/api-guard.ts
+  s_19f7c30e5a97c1::t_34784482a2bc4d 33-102,104-109,132-133,135
+docs/routing-architecture.md
+  s_19f7c30e5a97c1::t_3026d5841cb569 108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "01fb3c44b9284911dee02c3cfcbed88ef65974f2",
+  "prompts": {},
+  "sessions": {
+    "s_19f7c30e5a97c1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "16e0ca29-c8c7-4756-835a-8346441b1f7e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
