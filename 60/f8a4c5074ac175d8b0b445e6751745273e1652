@@ -1,0 +1,29 @@
+docs/configuration.md
+  s_f4898b3c9ce06c::t_17867e14642a9f 429-432
+docs/routing-architecture.md
+  s_6b845d8e2bf396::t_c06e852ccaf91e 292-294,306-311
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "60f8a4c5074ac175d8b0b445e6751745273e1652",
+  "prompts": {},
+  "sessions": {
+    "s_6b845d8e2bf396": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d4c8-c476-7a53-bf85-b24282cddaf6",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_f4898b3c9ce06c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d4c9-2d0d-7a71-9029-d68b9760509d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
