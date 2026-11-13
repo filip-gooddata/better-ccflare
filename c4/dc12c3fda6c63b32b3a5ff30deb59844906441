@@ -1,0 +1,21 @@
+packages/forecast/src/service/__tests__/service-replay.test.ts
+  s_cfc8138da89cc1::t_abb897e366f30d 23,80-82
+packages/forecast/src/service/__tests__/service.test.ts
+  s_cfc8138da89cc1::t_0583006cd2360e 558-561
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c4dc12c3fda6c63b32b3a5ff30deb59844906441",
+  "prompts": {},
+  "sessions": {
+    "s_cfc8138da89cc1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d280-28ab-7b03-80d0-95ba3b9c661b",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
