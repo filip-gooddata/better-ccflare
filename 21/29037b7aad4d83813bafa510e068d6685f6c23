@@ -1,0 +1,41 @@
+packages/forecast/src/engine/README.md
+  s_e82483cd459581::t_ee082f174fdb5d 41-44
+packages/forecast/src/engine/__tests__/fixtures-response.ts
+  s_eb2f228a5d111f::t_ac1881cc83945d 202
+packages/forecast/src/engine/__tests__/replay-2026-11-12.test.ts
+  s_e82483cd459581::t_a8e85930e0f1ef 74,104,111,114-119,121-125,128,130,132-151
+packages/forecast/src/engine/__tests__/simulate.test.ts
+  s_eb2f228a5d111f::t_f9d237ce979be4 265-268,283-375
+packages/forecast/src/engine/model.ts
+  s_eb2f228a5d111f::t_c2beb2d329bffd 141-142
+packages/forecast/src/engine/simulate.ts
+  s_eb2f228a5d111f::t_ba0bb494691e4c 83-84,86,96,258,283,332-337,339-340,362-375,377,427,489-495,605,648
+packages/forecast/src/engine/__tests__/planner.test.ts
+  s_eb2f228a5d111f::t_257a12c43a5812 228-269
+packages/forecast/src/engine/planner.ts
+  s_eb2f228a5d111f::t_a43630b7aabd13 442,457-493,498,501-525
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2129037b7aad4d83813bafa510e068d6685f6c23",
+  "prompts": {},
+  "sessions": {
+    "s_e82483cd459581": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d25c-7886-7e73-952f-6fa493075d76",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_eb2f228a5d111f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "08a4881d-9a95-4543-9f53-5ad63fc3f499",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
