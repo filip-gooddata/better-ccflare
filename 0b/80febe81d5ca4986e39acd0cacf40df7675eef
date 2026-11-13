@@ -1,0 +1,41 @@
+packages/proxy/src/handlers/__tests__/family-refusal.test.ts
+  s_e145f4403712ba::t_1528591971c9a6 199-270
+packages/proxy/src/handlers/__tests__/proxy-operations-family-refusal.test.ts
+  s_78bb5e1d8204b8::t_c808d66a8c1d5e 21,56,324-345
+packages/proxy/src/handlers/family-refusal.ts
+  s_44b93a82f0d4ad::t_4c72b67b64bdb6 76-94,96,125-133,135,137-138,177-205
+packages/proxy/src/handlers/proxy-operations.ts
+  s_44b93a82f0d4ad::t_8611024715b905 3344-3348
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0b80febe81d5ca4986e39acd0cacf40df7675eef",
+  "prompts": {},
+  "sessions": {
+    "s_44b93a82f0d4ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d4bc-2185-7930-bf59-23701d4d69b0",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_78bb5e1d8204b8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d4d8c9bc-ea18-4c58-b857-704908493b43",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_e145f4403712ba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d4bc-ab96-7671-876e-6f3f49e681f5",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
