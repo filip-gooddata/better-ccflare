@@ -1,0 +1,19 @@
+docs/forecast-endpoint.md
+  s_e21f1823ad526f::t_8cbcbeba12371d 276-278
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7919b96fb07993ab5598b554bcb2bcb8a08de601",
+  "prompts": {},
+  "sessions": {
+    "s_e21f1823ad526f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "634d3f22-ff7b-424e-bcc8-39944213f1b9",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
