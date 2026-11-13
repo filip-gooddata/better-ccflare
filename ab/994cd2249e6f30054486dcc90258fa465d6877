@@ -1,0 +1,21 @@
+packages/forecast/src/engine/__tests__/planner.test.ts
+  s_eb2f228a5d111f::t_944697c92b4a22 5,232,246-251,274-296
+packages/forecast/src/engine/planner.ts
+  s_eb2f228a5d111f::t_b7837500ad6e12 475-477,479,484
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ab994cd2249e6f30054486dcc90258fa465d6877",
+  "prompts": {},
+  "sessions": {
+    "s_eb2f228a5d111f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "08a4881d-9a95-4543-9f53-5ad63fc3f499",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
