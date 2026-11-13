@@ -1,0 +1,23 @@
+apps/server/src/strategy.test.ts
+  s_f0ce2d1322acd2::t_8a3119a0ae242b 99,431
+packages/forecast/src/engine/__tests__/scenarios.test.ts
+  s_f0ce2d1322acd2::t_73fd32d178adc5 56
+packages/forecast/src/prewarm/README.md
+  s_f0ce2d1322acd2::t_461db756b6c02f 63-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8fc52489ac660ed1ef8c97d5dcf156c70a9e1548",
+  "prompts": {},
+  "sessions": {
+    "s_f0ce2d1322acd2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e8548f07-e935-411a-8b6b-18c89ec2ff83",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
