@@ -1,0 +1,21 @@
+packages/forecast/src/service/__tests__/service.test.ts
+  s_66707729be61c1::t_aff34652c42198 1006,1010,1012-1013,1016-1017,1020-1023
+packages/forecast/src/service/log-lines.ts
+  s_66707729be61c1::t_1bedc12dffb576 73-78,82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "217b10f04df7497f155f81131f7dbc6df348ae14",
+  "prompts": {},
+  "sessions": {
+    "s_66707729be61c1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "831e650d-cfc1-4c6f-bd2d-7a54f1b5c297",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
