@@ -1,0 +1,19 @@
+packages/forecast/src/prewarm/__tests__/fakes.ts
+  s_f0ce2d1322acd2::t_8f90f62d664e2b 43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b13449c0955bdb17b1991a92c14547e6d74c1cd5",
+  "prompts": {},
+  "sessions": {
+    "s_f0ce2d1322acd2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e8548f07-e935-411a-8b6b-18c89ec2ff83",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
