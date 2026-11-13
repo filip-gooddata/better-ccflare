@@ -1,0 +1,23 @@
+apps/server/src/forecast-wiring.test.ts
+  s_303232b50a578a::t_6059635d589df3 443-474,961-966
+apps/server/src/forecast-wiring.ts
+  s_303232b50a578a::t_ad5a16508976e6 96-100,317-318
+apps/server/src/server.ts
+  s_303232b50a578a::t_d3290d15b968a1 212-213,247,252-254,258-259,262,267,269,1590
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "955a27afae0d1d71edb858089de35dc677026067",
+  "prompts": {},
+  "sessions": {
+    "s_303232b50a578a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "684d9820-0320-4b8d-8883-24e4a9949d74",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
