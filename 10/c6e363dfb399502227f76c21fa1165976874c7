@@ -1,0 +1,19 @@
+packages/forecast/src/engine/__tests__/calibration-step.test.ts
+  s_307655d70a9ef7::t_0b9d54b38eea15 1-231
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "10c6e363dfb399502227f76c21fa1165976874c7",
+  "prompts": {},
+  "sessions": {
+    "s_307655d70a9ef7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d9a9-6a35-77c1-9360-27bb1d0fe43a",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
