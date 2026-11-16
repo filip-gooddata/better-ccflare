@@ -1,0 +1,53 @@
+.gitignore
+  s_e1bcb794ac3ecc::t_c85c94cccb1e90 52
+apps/cli/build-multi-arch.ts
+  s_e1bcb794ac3ecc::t_92735c2a8dd6b2 216-235
+apps/cli/package.json
+  s_e1bcb794ac3ecc::t_77ee30ec959937 20
+packages/forecast/src/service/__tests__/fixtures/test-forecast-worker.ts
+  s_8dac3ad3daede5::t_70d356e8609745 1-53
+packages/forecast/src/service/__tests__/forecast-worker-real.test.ts
+  s_e1bcb794ac3ecc::t_ab620bf374aa62 1-103
+packages/forecast/src/service/__tests__/forecast-worker-runner.test.ts
+  s_e1bcb794ac3ecc::t_3b7350bd3c55a4 1-170
+packages/forecast/src/service/__tests__/pace-refit-log.test.ts
+  s_8dac3ad3daede5::t_eeca79b0716067 1-114
+packages/forecast/src/service/__tests__/service.test.ts
+  s_e1bcb794ac3ecc::t_fadeb03e4d791e 9-13,42-46,54-55,349,1188-1420
+packages/forecast/src/service/embedded-forecast-worker.d.ts
+  s_e1bcb794ac3ecc::t_5de72c9a3fd9fc 1-5
+packages/forecast/src/service/forecast-worker-runner.ts
+  s_e1bcb794ac3ecc::t_dc1d967955edd1 1-177
+packages/forecast/src/service/forecast-worker.ts
+  s_e1bcb794ac3ecc::t_e12ded6428349e 1-40
+packages/forecast/src/service/pace-refit-runner.ts
+  s_e1bcb794ac3ecc::t_e1e07fea2163cc 1-56
+packages/forecast/src/service/pace-refit-log.ts
+  s_e1bcb794ac3ecc::t_aea2199095268a 1-58
+packages/forecast/src/service/service.ts
+  s_e1bcb794ac3ecc::t_1286924dc89020 1-6,36-41,52-78,110-111,155-164,248,275-351,386-389,521-523,526
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2256d34a5a2216ffab1595d16f99e2a7d2588ec3",
+  "prompts": {},
+  "sessions": {
+    "s_8dac3ad3daede5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e4ce-5bfe-77b0-b3e8-75667a900256",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_e1bcb794ac3ecc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "157df98e-6854-44b6-bef4-fefb926fa7d2",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
