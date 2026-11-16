@@ -2,6 +2,8 @@ packages/forecast/src/engine/__tests__/planner.test.ts
   s_98a754253e0181::t_d526499612442a 443-508
 packages/forecast/src/engine/planner.ts
   s_98a754253e0181::t_170111cb5ff1ce 205-208,214-216,219,236,242-248,326,528,532,539,541,651-653,657,659-665
+packages/forecast/src/service/__tests__/log-lines.test.ts
+  s_4b6c31f45b5113::t_c66603c44d61c6 124-125
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -9,6 +11,14 @@ packages/forecast/src/engine/planner.ts
   "base_commit_sha": "0c8f7638ff6745364bfeb91023a7682fa3d44b95",
   "prompts": {},
   "sessions": {
+    "s_4b6c31f45b5113": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5e78ca10-bf52-442d-ac6a-49a82f888ccf",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
     "s_98a754253e0181": {
       "agent_id": {
         "tool": "claude",
