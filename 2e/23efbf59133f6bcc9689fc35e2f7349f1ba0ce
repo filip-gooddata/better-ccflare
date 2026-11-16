@@ -1,0 +1,21 @@
+apps/server/src/strategy.test.ts
+  s_09bb09f443e88d::t_97398645482420 95,422
+packages/forecast/src/service/__tests__/service-replay.test.ts
+  s_09bb09f443e88d::t_249fd95714c87c 197-199,203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2e23efbf59133f6bcc9689fc35e2f7349f1ba0ce",
+  "prompts": {},
+  "sessions": {
+    "s_09bb09f443e88d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "759c1ed4-9399-462e-86f0-4f09816f46c6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
