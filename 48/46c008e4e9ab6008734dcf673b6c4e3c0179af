@@ -1,0 +1,79 @@
+docs/configuration.md
+  s_b216447fd7861a::t_ffc0a28d4e95de 135-137,580
+packages/config/src/forecast-settings.test.ts
+  s_b216447fd7861a::t_75fee25bd86ce6 50,54-73,110,137
+packages/config/src/forecast-settings.ts
+  s_b216447fd7861a::t_b5e0e5af8c4e3d 29,337-342
+packages/forecast/src/engine/__tests__/calibration-step.test.ts
+  s_197bae15ccb83b::t_5fa12ea89747c5 58
+packages/forecast/src/engine/__tests__/calibration.test.ts
+  s_197bae15ccb83b::t_a91f8c2c3bc96c 46
+packages/forecast/src/engine/__tests__/days.test.ts
+  s_197bae15ccb83b::t_dc81d92faacaf9 54,176,193-201
+packages/forecast/src/engine/__tests__/fixtures-response.ts
+  s_197bae15ccb83b::t_4d91868c69104b 22,62,168
+packages/forecast/src/engine/__tests__/fixtures-sim.ts
+  s_197bae15ccb83b::t_6dde264788f5c6 16,55,193
+packages/forecast/src/engine/__tests__/inputs.test.ts
+  s_001d00ca6656c3::t_951b11af46388a 10,34,44-46
+packages/forecast/src/engine/__tests__/pace-wire.test.ts
+  s_9672a816fc3a25::t_2b1a4043d4f7d5 2-4,7-8,10-16,18-28,30-35,37-40,42-58,61-62,65-66,69-79,81-89,91-112,114,116,118-124,127-129,131-140,143-147,149-151
+packages/forecast/src/engine/__tests__/scenarios.test.ts
+  s_b216447fd7861a::t_ed092c2819a7c5 20,33-34,57,198,207,230,265-429,436-437,460-461,471,483,494-495,514,545,577,606,638,742
+packages/forecast/src/engine/days.ts
+  s_b216447fd7861a::t_a6b13bb22449bf 32,64-65
+packages/forecast/src/engine/engine.ts
+  s_b216447fd7861a::t_8367aedad9147f 16,46-51,82-128,161-168,187-188
+packages/forecast/src/engine/model.ts
+  s_b216447fd7861a::t_977ad55f32dae7 13,34,77,93-94
+packages/forecast/src/engine/scenarios.ts
+  s_001d00ca6656c3::t_25ebf10ec97f66 3-4,13,24,170-174,194,260,263,284,304-306,324
+packages/forecast/src/prewarm/__tests__/fakes.ts
+  s_197bae15ccb83b::t_7f2101110fe1bb 44
+packages/forecast/src/service/__tests__/log-lines.test.ts
+  s_001d00ca6656c3::t_e901e6492b7f98 10,20-48,54-64,118-119,123-128,143-149,158-189,191-198,203,224-247,249-254,266,271,274,284,286,289,292,296,298-307,311,314-319,322,324-338,363
+packages/forecast/src/service/log-lines.ts
+  s_b216447fd7861a::t_1deae3b614248d 4,8,95-99,129-132,134-177,179,183,195,223-229,232-234,243-248,252-255,272
+packages/forecast/src/types.ts
+  s_b216447fd7861a::t_ed386d7ed0a3a5 9-10,194-195,221,328-339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4846c008e4e9ab6008734dcf673b6c4e3c0179af",
+  "prompts": {},
+  "sessions": {
+    "s_001d00ca6656c3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e440-984d-7300-9bef-f3383e16125a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_197bae15ccb83b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e442-60dc-7d73-afe9-22a1babbfbfb",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_9672a816fc3a25": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9ca2fce0-3a84-4dc2-aeb3-844e40cf98b7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_b216447fd7861a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ccdbf401-da8d-461f-bfb9-579f52b1a55f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
