@@ -1,0 +1,29 @@
+packages/proxy/src/__tests__/usage-collector-cache-write-split.test.ts
+  s_c2fcd4d2ccdefc::t_07782c03a43a46 1-203
+packages/proxy/src/usage-collector.ts
+  s_8b9eb6a087bfd8::t_f0868e3e8b6c62 1065-1068
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3a5ac79386043c1966bb761ddf39779b9da214c7",
+  "prompts": {},
+  "sessions": {
+    "s_8b9eb6a087bfd8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3c7b7f65-41e2-4bd9-a9c1-5206f5b02220",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_c2fcd4d2ccdefc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e425-a322-7ab1-9de7-f04f17aa9f3f",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
