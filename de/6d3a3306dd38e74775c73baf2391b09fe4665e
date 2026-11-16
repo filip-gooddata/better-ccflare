@@ -1,0 +1,29 @@
+packages/forecast/src/engine/__tests__/pace-wire.test.ts
+  s_05f5bf20544211::t_4202d99202d1d9 8-12
+packages/forecast/src/engine/__tests__/scenarios.test.ts
+  s_05f5bf20544211::t_b5b8e36417bec0 197-203,235-241,447-460,483-496,504-512,524-530,558-566,595-603,635-641,670-676,708-714,818-824
+packages/forecast/src/engine/engine.ts
+  s_05f5bf20544211::t_1b303ee2d3e4fe 46,157
+packages/forecast/src/engine/scenarios.ts
+  s_05f5bf20544211::t_08c4dfc89d3b49 7
+packages/forecast/src/service/__tests__/log-lines.test.ts
+  s_05f5bf20544211::t_3f7663a1f9795d 4,119-123,186-189,210-212,253-255,344-351
+packages/forecast/src/service/log-lines.ts
+  s_05f5bf20544211::t_a95c9270ae8798 139,152-153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "de6d3a3306dd38e74775c73baf2391b09fe4665e",
+  "prompts": {},
+  "sessions": {
+    "s_05f5bf20544211": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e447-9fe6-7ed2-86be-776224643ca3",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
