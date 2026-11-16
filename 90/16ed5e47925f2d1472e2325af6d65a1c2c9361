@@ -1,0 +1,29 @@
+docs/forecast-storage.md
+  s_b816e07ef09784::t_32196e2294c480 1-53
+docs/routing-architecture.md
+  s_2ca5bfb8dbd5f2::t_57377c9db3e066 346
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9016ed5e47925f2d1472e2325af6d65a1c2c9361",
+  "prompts": {},
+  "sessions": {
+    "s_2ca5bfb8dbd5f2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "826ec5e7-7b1a-4625-bcd7-284d0fb25f12",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_b816e07ef09784": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e42f-31ff-7de1-bea7-fe227e3d0ed8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
