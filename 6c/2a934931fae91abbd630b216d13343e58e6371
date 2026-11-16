@@ -1,0 +1,19 @@
+packages/forecast/src/engine/pace/__tests__/bands.test.ts
+  s_711b0821f9374c::t_b077a4bc7a8990 1-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6c2a934931fae91abbd630b216d13343e58e6371",
+  "prompts": {},
+  "sessions": {
+    "s_711b0821f9374c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_711b0821f9374c",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
