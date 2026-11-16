@@ -1,0 +1,53 @@
+packages/forecast/src/engine/__tests__/blocked.test.ts
+  s_55abc506f729b0::t_36e18c417f5d28 202,228-284
+packages/forecast/src/engine/__tests__/calibration-step.test.ts
+  s_55abc506f729b0::t_ee2a5cb7f824d0 69
+packages/forecast/src/engine/__tests__/calibration.test.ts
+  s_55abc506f729b0::t_7d544bec85f021 59
+packages/forecast/src/engine/__tests__/cooldown-start.test.ts
+  s_55abc506f729b0::t_425ea88e58545b 1-307
+packages/forecast/src/engine/__tests__/fixtures-engine.ts
+  s_55abc506f729b0::t_7377341b6eeb7a 191
+packages/forecast/src/engine/__tests__/fixtures-response.ts
+  s_55abc506f729b0::t_0c8223f70680fd 77
+packages/forecast/src/engine/__tests__/fixtures-sim.ts
+  s_55abc506f729b0::t_b8596a0be0fe36 67,82
+packages/forecast/src/engine/__tests__/scenarios.test.ts
+  s_55abc506f729b0::t_39e810e20aced8 70
+packages/forecast/src/engine/__tests__/shared.test.ts
+  s_55abc506f729b0::t_efc4625d1f8359 17
+packages/forecast/src/engine/__tests__/window-instance.test.ts
+  s_55abc506f729b0::t_4acd7c5d3a06f9 31
+packages/forecast/src/prewarm/__tests__/fakes.ts
+  s_55abc506f729b0::t_eb717e70d1bf3c 61
+packages/forecast/src/types.ts
+  s_16b75abaf88376::t_2c406c3bb076a6 91-97
+packages/forecast/src/engine/past.ts
+  s_55abc506f729b0::t_ff3450a9b816bd 151-164,207-209,236-244,256-261,302-303,325,364-366,391-393
+packages/forecast/src/engine/stops.ts
+  s_55abc506f729b0::t_b85a5689d7ff36 17,164-167,180-189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "90cb695b0d110689faf6dca2b34e4dfd39b8a8c4",
+  "prompts": {},
+  "sessions": {
+    "s_16b75abaf88376": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e393-29e0-7d62-a20e-5fdd5fa99fb1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_55abc506f729b0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7d31c981-c832-43df-976d-5b0653ee7964",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
