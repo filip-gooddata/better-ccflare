@@ -1,0 +1,21 @@
+packages/forecast/src/history/ports.ts
+  s_bd42a9459db93a::t_cdf158b3da7653 7,44
+packages/forecast/src/history/session-key.ts
+  s_bd42a9459db93a::t_564e8f0ee60b9d 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0fdbebd3ebb0eb786e8bdb3a04ffc81249932f45",
+  "prompts": {},
+  "sessions": {
+    "s_bd42a9459db93a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "71c4b90e-ece6-420a-8e30-8e5567172a95",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
