@@ -1,0 +1,19 @@
+packages/proxy/src/__tests__/usage-collector-cache-write-split.test.ts
+  s_535eb61fbae869::t_c2276360130d8a 97-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d5899267f0de54249a5fff74f961cbfef8c44d86",
+  "prompts": {},
+  "sessions": {
+    "s_535eb61fbae869": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2fbd5374-8fa5-4c76-936b-20e33228c905",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
