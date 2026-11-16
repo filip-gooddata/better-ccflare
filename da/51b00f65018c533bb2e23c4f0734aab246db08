@@ -19,7 +19,7 @@ packages/forecast/src/engine/__tests__/served-day.test.ts
 packages/forecast/src/engine/__tests__/stops.test.ts
   s_d72098c84a7c93::t_95b057a5085c67 5,34,60-68,71-79,87-92,117,140-142,144-145,147,153-155
 packages/forecast/src/engine/engine.ts
-  s_79ca70a4e5d668::t_513f7a7ecaaf6c 7-8,51,226-232,236-237
+  s_79ca70a4e5d668::t_513f7a7ecaaf6c 7-8,51,52,226-232,227-233,236-237
 packages/forecast/src/engine/index.ts
   s_79ca70a4e5d668::t_c0b662c85050b1 27-32
 packages/forecast/src/engine/response.ts
@@ -27,11 +27,11 @@ packages/forecast/src/engine/response.ts
 packages/forecast/src/engine/served-day.ts
   s_79ca70a4e5d668::t_35d8f2b5c63ec6 1-138
 packages/forecast/src/service/__tests__/service.test.ts
-  s_79ca70a4e5d668::t_c34b36f002aa02 1158-1227
+  s_79ca70a4e5d668::t_c34b36f002aa02 1158-1227,1585,2217-2285
 packages/forecast/src/service/service.ts
-  s_79ca70a4e5d668::t_da6cdf51a40e3f 23,103,199,211
+  s_79ca70a4e5d668::t_da6cdf51a40e3f 23,35,103,127,199,211,320,332
 packages/forecast/src/types.ts
-  s_79ca70a4e5d668::t_a184d3b47df106 210-217,365-366
+  s_79ca70a4e5d668::t_a184d3b47df106 210-217,217-224,365-366,372-373
 packages/forecast/src/engine/__tests__/weekly-cap.test.ts
   s_d72098c84a7c93::t_3aaee2b5a412fb 71-72,74-75,86-87,90,99,101
 ---
