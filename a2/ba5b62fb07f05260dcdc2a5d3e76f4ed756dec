@@ -1,0 +1,21 @@
+packages/forecast/src/engine/pace/index.ts
+  s_9672a816fc3a25::t_3d1bea81f58c30 31
+packages/forecast/src/engine/pace/bands.ts
+  s_9672a816fc3a25::t_e093f5527d9fa1 1-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a2ba5b62fb07f05260dcdc2a5d3e76f4ed756dec",
+  "prompts": {},
+  "sessions": {
+    "s_9672a816fc3a25": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9ca2fce0-3a84-4dc2-aeb3-844e40cf98b7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
