@@ -1,0 +1,31 @@
+docs/routing-architecture.md
+  s_04b9b887c74d2c::t_9722658babc79e 352
+packages/forecast/src/service/__tests__/service.test.ts
+  s_e5bddd9775c213::t_9916ce5cc3983a 1843-2040
+packages/forecast/src/service/service.ts
+  s_e5bddd9775c213::t_9b78a4d1ae606a 2-5,79-80,106,132,180-212,216,219-220,475-476
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e3e0486300c42020b3025068b5c4cb41b9acb612",
+  "prompts": {},
+  "sessions": {
+    "s_04b9b887c74d2c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e453-2a7c-7372-a5ac-536710cf1afe",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_e5bddd9775c213": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b04e6f0e-6010-4db6-9e16-fa67d5ca5d1b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
