@@ -1,0 +1,35 @@
+apps/server/src/strategy.test.ts
+  s_f83f79454d4208::t_b1926a44a693d5 96
+docs/configuration.md
+  s_0c7f6b3bd0487d::t_5839aeb126c643 131,136
+docs/routing-architecture.md
+  s_0c7f6b3bd0487d::t_df0fc648a17d45 369
+packages/config/src/forecast-settings.test.ts
+  s_0c7f6b3bd0487d::t_e8ffeab56e25eb 46
+packages/config/src/forecast-settings.ts
+  s_0c7f6b3bd0487d::t_5c562b787b4759 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cf4f210faba1d4644ae0f13a59ec6bf48da938a6",
+  "prompts": {},
+  "sessions": {
+    "s_0c7f6b3bd0487d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e40a-1213-7013-b57d-1bca88824b5a",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_f83f79454d4208": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e40c-14d0-7f50-9d7e-a56f50032e37",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
