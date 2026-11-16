@@ -1,0 +1,19 @@
+packages/forecast/src/history/usage-detail.ts
+  s_c77f3b5e99417f::t_7096655c845465 1-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "63d7af6da9dc21ceaad8f8f99febda5412be3f55",
+  "prompts": {},
+  "sessions": {
+    "s_c77f3b5e99417f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e422-2070-7871-9af2-50a8258ea076",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
