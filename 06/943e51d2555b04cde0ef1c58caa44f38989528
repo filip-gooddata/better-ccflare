@@ -1,0 +1,23 @@
+docs/configuration.md
+  s_8ed3ae768f1e4f::t_89b3ad6114a2cc 135-136
+docs/forecast-endpoint.md
+  s_8ed3ae768f1e4f::t_4b8c2695d4b1af 1,8,46-65,149,285-293
+packages/forecast/src/engine/README.md
+  s_8ed3ae768f1e4f::t_497294c4f59db1 24-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "06943e51d2555b04cde0ef1c58caa44f38989528",
+  "prompts": {},
+  "sessions": {
+    "s_8ed3ae768f1e4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6dd7e9c5-ddc7-4555-a472-f5b4c11b388c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
