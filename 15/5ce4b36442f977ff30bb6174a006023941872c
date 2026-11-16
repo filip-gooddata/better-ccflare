@@ -1,0 +1,137 @@
+.gitignore
+  s_1dd271f709e1a9::t_eabaf323fc6306 52
+apps/cli/build-multi-arch.ts
+  s_1dd271f709e1a9::t_547dbd3772127e 216-235
+apps/cli/package.json
+  s_1dd271f709e1a9::t_021e3c1e5f6f4e 20
+apps/server/src/strategy.test.ts
+  s_1dd271f709e1a9::t_c11087f9e98b31 95,97,422
+docs/configuration.md
+  s_1dd271f709e1a9::t_bbc88f749ddd86 131,135,137-139,580
+docs/routing-architecture.md
+  s_1dd271f709e1a9::t_68e9939f4e699a 381
+packages/config/src/forecast-settings.test.ts
+  s_1dd271f709e1a9::t_e7cb38e04de47a 46,50,54-73,110,137
+packages/config/src/forecast-settings.ts
+  s_1dd271f709e1a9::t_cda68734945498 29,56,337-342
+packages/forecast/src/engine/__tests__/calibration-step.test.ts
+  s_1dd271f709e1a9::t_80474a87be2ea8 58
+packages/forecast/src/engine/__tests__/calibration.test.ts
+  s_1dd271f709e1a9::t_c934cd2c1baa71 46
+packages/forecast/src/engine/__tests__/days.test.ts
+  s_1dd271f709e1a9::t_a0acb89141009e 54,176,193-201
+packages/forecast/src/engine/__tests__/fixtures-response.ts
+  s_1dd271f709e1a9::t_edc706919e5cb2 22,62,168
+packages/forecast/src/engine/__tests__/fixtures-sim.ts
+  s_1dd271f709e1a9::t_ac30040499895d 16,55,193
+packages/forecast/src/engine/__tests__/inputs.test.ts
+  s_1dd271f709e1a9::t_0d69aff29d6097 10,34,44-46
+packages/forecast/src/engine/__tests__/pace-fitted.test.ts
+  s_1dd271f709e1a9::t_14155ea4750e1c 2-4,7,11-16,19,22,25-26,28-35,38-57,65-67,71-76,79-85,88-106,108-121,123-133,135-144
+packages/forecast/src/engine/__tests__/pace-instants.test.ts
+  s_1dd271f709e1a9::t_ac9b1cd0595848 1-159
+packages/forecast/src/engine/__tests__/pace-wire.test.ts
+  s_1dd271f709e1a9::t_c6c7562a5589fb 1-157
+packages/forecast/src/engine/__tests__/replay-2026-11-12.test.ts
+  s_1dd271f709e1a9::t_26b4744eb5eeff 12-14,73,82-84,87-88,94,120-121,125,136-141,228,250-251,261-262
+packages/forecast/src/engine/__tests__/replay-2026-11-13.test.ts
+  s_1dd271f709e1a9::t_94159275c76929 8-10,41,44,49,52,55-56,58
+packages/forecast/src/engine/__tests__/scenarios.test.ts
+  s_1dd271f709e1a9::t_3ab2e4ba21eca9 20,33-34,57,197-203,212,235-241,276-440,447-460,483-496,504-512,524-526,528-529,531,540-541,558-566,595-603,635-641,670-676,708-714,818-824
+packages/forecast/src/engine/__tests__/weekly-cap.test.ts
+  s_1dd271f709e1a9::t_7829456ee95a95 65,71-74,77,86,89,92-94
+packages/forecast/src/engine/days.ts
+  s_1dd271f709e1a9::t_5751a67588c35d 32,64-65
+packages/forecast/src/engine/engine.ts
+  s_1dd271f709e1a9::t_fa58127545fcdd 16,46,77-123,156-157,176-177
+packages/forecast/src/engine/model.ts
+  s_1dd271f709e1a9::t_ebf9691c7668e6 13,34,77,93-94
+packages/forecast/src/engine/pace/__tests__/bands.test.ts
+  s_1dd271f709e1a9::t_d5a7026beef57e 1-94
+packages/forecast/src/engine/pace/__tests__/calendar.test.ts
+  s_1dd271f709e1a9::t_3f509b55701d04 1-67
+packages/forecast/src/engine/pace/__tests__/daytypes.test.ts
+  s_1dd271f709e1a9::t_9bff9a94c0f415 1-117
+packages/forecast/src/engine/pace/__tests__/fit.test.ts
+  s_1dd271f709e1a9::t_b0c8027d1a2f29 1-305
+packages/forecast/src/engine/pace/__tests__/fixtures/instants.json
+  s_1dd271f709e1a9::t_623c3ccf21a51b 1-12080
+packages/forecast/src/engine/pace/__tests__/instants.test.ts
+  s_1dd271f709e1a9::t_0e6f24ef2ecea3 1-66
+packages/forecast/src/engine/pace/__tests__/series.test.ts
+  s_1dd271f709e1a9::t_43c6592b2efe1e 1-79
+packages/forecast/src/engine/pace/__tests__/synth.ts
+  s_1dd271f709e1a9::t_dcf5940965d5cc 1-58
+packages/forecast/src/engine/pace/apply.ts
+  s_1dd271f709e1a9::t_24f50f7561d04c 1-72
+packages/forecast/src/engine/pace/bands.ts
+  s_1dd271f709e1a9::t_d5f6f0e9b8c619 1-59
+packages/forecast/src/engine/pace/calendar.ts
+  s_1dd271f709e1a9::t_76e97f3f20c6c7 1-98
+packages/forecast/src/engine/pace/daytypes.ts
+  s_1dd271f709e1a9::t_dee2a672c1721b 1-248
+packages/forecast/src/engine/pace/fit.ts
+  s_1dd271f709e1a9::t_eb733525274d73 1-567
+packages/forecast/src/engine/pace/grammar.ts
+  s_1dd271f709e1a9::t_6f319bf6bd8f00 1-281
+packages/forecast/src/engine/pace/index.ts
+  s_1dd271f709e1a9::t_12f9785736afbe 1-5
+packages/forecast/src/engine/pace/rows.ts
+  s_1dd271f709e1a9::t_823001ff093e93 1-69
+packages/forecast/src/engine/pace/series.ts
+  s_1dd271f709e1a9::t_18991e8ffaf905 1-53
+packages/forecast/src/engine/pace/stats.ts
+  s_1dd271f709e1a9::t_a5faf9d8167ebe 1-88
+packages/forecast/src/engine/pace/types.ts
+  s_1dd271f709e1a9::t_8cd07dbee26440 1-151
+packages/forecast/src/engine/scenarios.ts
+  s_1dd271f709e1a9::t_690091c54e70c4 3-4,7-8,19,165-169,189,255,258,279,299-301,319
+packages/forecast/src/prewarm/__tests__/fakes.ts
+  s_1dd271f709e1a9::t_b916715ce2a2b0 44
+packages/forecast/src/service/__tests__/fixtures/test-forecast-worker.ts
+  s_1dd271f709e1a9::t_515ea0b154f486 1-55
+packages/forecast/src/service/__tests__/forecast-worker-real.test.ts
+  s_1dd271f709e1a9::t_ff0b1ffd109898 1-108
+packages/forecast/src/service/__tests__/forecast-worker-runner.test.ts
+  s_1dd271f709e1a9::t_f4434838fa54fc 1-170
+packages/forecast/src/service/__tests__/log-lines.test.ts
+  s_1dd271f709e1a9::t_d499abb9b311b7 4,20-48,54-76,130-135,139-144,159-165,174-213,215-222,227-229,248-279,281-286,298,303,306,316,318,321,324,328,330-339,343,346-351,354,356-376,401
+packages/forecast/src/service/__tests__/pace-refit-log.test.ts
+  s_1dd271f709e1a9::t_c680fbcc208118 1-157
+packages/forecast/src/service/__tests__/service-replay.test.ts
+  s_1dd271f709e1a9::t_443ef0627261f3 138,193,198-200,204
+packages/forecast/src/service/__tests__/service.test.ts
+  s_1dd271f709e1a9::t_e8fc80145fe86c 9-13,63-67,75-76,375,1496-1520,1522,1544,1547-1548,2246-2480
+packages/forecast/src/service/embedded-forecast-worker.d.ts
+  s_1dd271f709e1a9::t_a4e1391535dbd8 1-5
+packages/forecast/src/service/forecast-worker-runner.ts
+  s_1dd271f709e1a9::t_e0d56fa35f7682 1-177
+packages/forecast/src/service/forecast-worker.ts
+  s_1dd271f709e1a9::t_dbb55efe77d08f 1-40
+packages/forecast/src/service/log-lines.ts
+  s_1dd271f709e1a9::t_c07527ca8d7cf5 4,8,118-121,151-154,156-194,196,200,212,240-246,249-251,260-265,269-272,289
+packages/forecast/src/service/pace-refit-log.ts
+  s_1dd271f709e1a9::t_b432c04cef8964 1-73
+packages/forecast/src/service/pace-refit-runner.ts
+  s_1dd271f709e1a9::t_b6187f7f0c4fd6 1-56
+packages/forecast/src/service/service.ts
+  s_1dd271f709e1a9::t_000462638544c2 1-6,49-54,65-87,130-131,176-185,365,392-468,503-506,638-640,643
+packages/forecast/src/types.ts
+  s_1dd271f709e1a9::t_a8088891a565e6 9-10,194-195,221,328-339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "155ce4b36442f977ff30bb6174a006023941872c",
+  "prompts": {},
+  "sessions": {
+    "s_1dd271f709e1a9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "818aa92c-815a-48eb-9a8b-6093805f43b6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
