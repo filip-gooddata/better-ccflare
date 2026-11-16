@@ -1,0 +1,19 @@
+packages/forecast/src/service/__tests__/service.test.ts
+  s_e1bcb794ac3ecc::t_f763bdaeea6e00 1199-1200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "64ee2245ba2734b9f7434870501beed74d838749",
+  "prompts": {},
+  "sessions": {
+    "s_e1bcb794ac3ecc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "157df98e-6854-44b6-bef4-fefb926fa7d2",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
