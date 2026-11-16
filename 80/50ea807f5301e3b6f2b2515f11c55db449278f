@@ -1,0 +1,19 @@
+packages/forecast/src/engine/__tests__/cooldown-start.test.ts
+  s_8ed3ae768f1e4f::t_b752893836c33e 127-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "16dad2a2e0329169ab3de63ab5614b4a7d8ab14a",
+  "prompts": {},
+  "sessions": {
+    "s_8ed3ae768f1e4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6dd7e9c5-ddc7-4555-a472-f5b4c11b388c",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
