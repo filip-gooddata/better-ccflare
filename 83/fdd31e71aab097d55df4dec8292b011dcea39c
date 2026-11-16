@@ -1,0 +1,29 @@
+docs/forecast-storage.md
+  s_0d07d232722dc0::t_5f3ef3cd63027d 51
+packages/forecast/src/history/__tests__/proxy-usage-detail.test.ts
+  s_0d07d232722dc0::t_e2613e518ada29 587,596-622
+packages/forecast/src/history/proxy-demand.ts
+  s_0d07d232722dc0::t_6476bb8a44131f 35,116-119,137-140
+packages/forecast/src/history/proxy-usage-detail.ts
+  s_0d07d232722dc0::t_63feae21f2bbab 19,48
+packages/forecast/src/service/__tests__/service.test.ts
+  s_0d07d232722dc0::t_73bee3736f6ae3 22,1667-1841
+packages/forecast/src/service/service.ts
+  s_0d07d232722dc0::t_56e791271fbbf5 4-12,77,145,220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "83fdd31e71aab097d55df4dec8292b011dcea39c",
+  "prompts": {},
+  "sessions": {
+    "s_0d07d232722dc0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "20879742-aa7b-4718-90c1-e86498b581cf",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
