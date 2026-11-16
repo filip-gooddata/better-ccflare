@@ -2,7 +2,7 @@ docs/forecast-endpoint.md
   s_8ed3ae768f1e4f::t_6b4037fe81ed46 1,8,127-135,138-141,153,296-300
   s_8ed3ae768f1e4f::t_450e8dafc0ecce 301-303
 docs/routing-architecture.md
-  s_8ed3ae768f1e4f::t_f520f42e9dad9b 363
+  s_8ed3ae768f1e4f::t_f520f42e9dad9b 363,381
 ---
 {
   "schema_version": "authorship/3.0.0",
