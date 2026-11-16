@@ -1,0 +1,21 @@
+packages/forecast/src/history/__tests__/proxy-usage-detail.test.ts
+  s_6ca758916c819d::t_9cce8900ccaa92 14-18,24,410-617
+packages/forecast/src/service/__tests__/service.test.ts
+  s_6ca758916c819d::t_0a802ea8b35476 18-21,491-518
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8cbe4ce453a8c816e45456bf9a1eff2e67a272b0",
+  "prompts": {},
+  "sessions": {
+    "s_6ca758916c819d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ef550aba-b59c-443c-b443-44eebd8a59f9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
