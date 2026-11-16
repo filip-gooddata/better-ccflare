@@ -41,3 +41,23 @@ packages/forecast/src/service/log-lines.ts
     }
   }
 }
+
+packages/forecast/src/service/__tests__/log-lines.test.ts
+  s_4b6c31f45b5113::t_c66603c44d61c6 124-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ee375de3b7f583445d10e64ee205709570e66d62",
+  "prompts": {},
+  "sessions": {
+    "s_4b6c31f45b5113": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5e78ca10-bf52-442d-ac6a-49a82f888ccf",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
