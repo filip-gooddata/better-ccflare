@@ -1,0 +1,29 @@
+packages/config/src/forecast-settings.test.ts
+  s_3965546ece258b::t_330ca6d58893d8 83-92,424-440
+packages/forecast/src/engine/__tests__/scenarios.test.ts
+  s_2067b5ad8cd453::t_21b9f9ccf5a52c 528,575,787
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e9074ac0981f043efe75179fc07e2651e19e17a3",
+  "prompts": {},
+  "sessions": {
+    "s_2067b5ad8cd453": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ebdf50b-8ec9-4b25-9b7f-f1f0afc657fa",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_3965546ece258b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e81e-a99b-70a2-a859-5fe697f9418b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
