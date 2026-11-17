@@ -1,0 +1,31 @@
+packages/forecast/src/engine/__tests__/engine-plan-worker.test.ts
+  s_046bdd80868213::t_eefa3f9d9df98d 1-111
+packages/forecast/src/service/__tests__/forecast-worker-real.test.ts
+  s_d240dd32da9a1f::t_bc567c13fb1743 109-205
+packages/forecast/src/engine/__tests__/plan-job.test.ts
+  s_046bdd80868213::t_0dd2f3db25a3e0 1-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9625c56a13393bd705734e1acfdf1180b46fbb4a",
+  "prompts": {},
+  "sessions": {
+    "s_046bdd80868213": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1eabe71b-4c27-401f-a4cb-240ffee4310e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_d240dd32da9a1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d0ab8ece-2ec3-40a6-b14f-0d3d4f8d9dfb",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
