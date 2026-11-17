@@ -1,0 +1,71 @@
+packages/forecast/src/engine/learn/fit-hook.ts
+  s_e1b921b583bdfc::t_6f651b613b95e9 1-28
+packages/forecast/src/engine/learn/index.ts
+  s_e1b921b583bdfc::t_a6e55c69293858 1-80
+packages/forecast/src/engine/learn/partition.ts
+  s_97cab68eb26112::t_a564335d7c890c 1-25
+packages/forecast/src/engine/learn/rows/bandwidth.ts
+  s_b4da34edc9dcee::t_a60797915bbbaa 1-7
+packages/forecast/src/engine/learn/rows/daytypes.ts
+  s_97cab68eb26112::t_660ee14c12d531 1-8
+packages/forecast/src/engine/learn/rows/halflife.ts
+  s_7903f1bdb8ff58::t_15fb5b3eed4f5e 1-7
+packages/forecast/src/engine/learn/rows/jitter.ts
+  s_7903f1bdb8ff58::t_43623da3de21b9 1-7
+packages/forecast/src/engine/learn/rows/lookback.ts
+  s_7903f1bdb8ff58::t_7b1954d7ae28ca 1-7
+packages/forecast/src/engine/learn/rows/pool.ts
+  s_97cab68eb26112::t_bfd0fa9b5ded46 1-7
+packages/forecast/src/engine/learn/rows/present.ts
+  s_7903f1bdb8ff58::t_7bdd2de1988e81 1-11
+packages/forecast/src/engine/learn/rows/workstart-sample.ts
+  s_b4da34edc9dcee::t_76b135298e5825 1-8
+packages/forecast/src/engine/learn/rows/workstart-share.ts
+  s_7903f1bdb8ff58::t_39dc1cba9d2f7a 1-7
+packages/forecast/src/engine/learn/select.ts
+  s_7903f1bdb8ff58::t_faa3e1c9752902 1-29
+packages/forecast/src/engine/learn/types.ts
+  s_97cab68eb26112::t_843b14ffdc6670 1-103
+packages/forecast/src/service/f2-learn-log.ts
+  s_e1b921b583bdfc::t_7147269939ff2e 1-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1a39a01b97c16af8993b5c561d01a4da55adb334",
+  "prompts": {},
+  "sessions": {
+    "s_7903f1bdb8ff58": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fdca3dfa-b558-47f3-bab9-e26d789bf5b4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_97cab68eb26112": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e832-2a70-7010-b002-5c5457a87d6b",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_b4da34edc9dcee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2e7dc41b-9c04-4c74-ab3f-38fe300e92c8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_e1b921b583bdfc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0deca41c-3aa5-45ef-9d65-4a7bc93abcdc",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
