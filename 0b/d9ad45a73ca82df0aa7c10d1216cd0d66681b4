@@ -1,0 +1,29 @@
+packages/forecast/src/contract/__tests__/validate.test.ts
+  s_7fad02c49d6bf4::t_c0312d9196344c 426-516
+packages/forecast/src/engine/__tests__/stop-chance.test.ts
+  s_b4da34edc9dcee::t_ea6ccf8b20864c 1-227
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0bd9ad45a73ca82df0aa7c10d1216cd0d66681b4",
+  "prompts": {},
+  "sessions": {
+    "s_7fad02c49d6bf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1d4d29f3-8bea-47c3-bbbe-f741a262e807",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_b4da34edc9dcee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2e7dc41b-9c04-4c74-ab3f-38fe300e92c8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
