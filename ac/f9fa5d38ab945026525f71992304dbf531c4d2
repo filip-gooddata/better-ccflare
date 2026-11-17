@@ -1,12 +1,12 @@
-packages/config/src/forecast-settings.test.ts
-  s_3965546ece258b::t_330ca6d58893d8 83-92,424-440
 packages/forecast/src/engine/__tests__/scenarios.test.ts
   s_2067b5ad8cd453::t_21b9f9ccf5a52c 528,575,787
+packages/config/src/forecast-settings.test.ts
+  s_3965546ece258b::t_330ca6d58893d8 83-92,424-440
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.5",
-  "base_commit_sha": "e9074ac0981f043efe75179fc07e2651e19e17a3",
+  "base_commit_sha": "acf9fa5d38ab945026525f71992304dbf531c4d2",
   "prompts": {},
   "sessions": {
     "s_2067b5ad8cd453": {
