@@ -1,0 +1,25 @@
+packages/proxy/src/__tests__/auto-refresh-limit-refusal-not-counted.test.ts
+  s_9a7505beb8900c::t_f1ecadf6c9f1f4 14-17,192-251
+packages/proxy/src/auto-refresh-scheduler.ts
+  s_9a7505beb8900c::t_2e334b085b7d59 38-41,61-66,69,71-72,76-90,901
+packages/proxy/src/handlers/__tests__/limit-response.test.ts
+  s_9a7505beb8900c::t_2be1d4b3a56f73 8,69-70,72-74,153-154,586,778-836
+packages/proxy/src/handlers/limit-response.ts
+  s_9a7505beb8900c::t_c6f37bd2a0d808 8,44-49,101-107,170,375-380,438,448-468
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8f77c0057f70fcdf14a7e8d4a4c6bef46c19bebf",
+  "prompts": {},
+  "sessions": {
+    "s_9a7505beb8900c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "46d2d080-f9bb-4578-a3e9-bd356351f9ed",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
