@@ -1,0 +1,19 @@
+packages/core/src/extra-usage.test.ts
+  s_89ec4df0e9d59c::t_8e2e3836a67f99 25-27,29,32-34,38,45-46,48-49,52,58-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3ffd4573e59e0aa12b0bea4050b839bb2914c478",
+  "prompts": {},
+  "sessions": {
+    "s_89ec4df0e9d59c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "69b8f368-faee-4c8d-b4ee-2351da2a1f5e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
