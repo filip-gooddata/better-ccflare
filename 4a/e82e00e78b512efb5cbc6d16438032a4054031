@@ -1,0 +1,29 @@
+packages/proxy/src/__tests__/family-refusal-e2e.test.ts
+  s_2d4d8562e6ad16::t_96ac1f3065d971 21
+packages/proxy/src/handlers/limit-blocked.ts
+  s_631e4f76152cba::t_c7438275f38775 36-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4ae82e00e78b512efb5cbc6d16438032a4054031",
+  "prompts": {},
+  "sessions": {
+    "s_2d4d8562e6ad16": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee82-6cd4-71b2-9564-6e6b1e2a6dd2",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_631e4f76152cba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee84-71da-7040-82b3-36b462f29b37",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
