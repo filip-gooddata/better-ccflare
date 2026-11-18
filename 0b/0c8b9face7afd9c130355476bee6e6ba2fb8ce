@@ -1,0 +1,25 @@
+docs/routing-architecture.md
+  s_87608cb738eee4::t_e51d46ec3db5e9 214,220
+packages/proxy/src/__tests__/pool-exhausted.test.ts
+  s_87608cb738eee4::t_0ae1af5be019cf 10,460-501
+packages/proxy/src/handlers/proxy-operations.ts
+  s_87608cb738eee4::t_31660e5b75f89e 1013-1014,1016,1059-1061,1184-1186
+packages/proxy/src/handlers/__tests__/zai-1305-retry-local-429-marker.test.ts
+  s_87608cb738eee4::t_0a9ba829b74808 1-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0b0c8b9face7afd9c130355476bee6e6ba2fb8ce",
+  "prompts": {},
+  "sessions": {
+    "s_87608cb738eee4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3f6aaea6-6246-4068-9e13-9b99ed660fa0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
