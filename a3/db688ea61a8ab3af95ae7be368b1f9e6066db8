@@ -1,0 +1,27 @@
+packages/proxy/src/__tests__/bun-leak-273-regression.test.ts
+  s_dcd2a22c3bf41b::t_957c0b31f9ef95 135-138,141,144
+packages/proxy/src/__tests__/family-refusal-e2e.test.ts
+  s_dcd2a22c3bf41b::t_acac13a2339aaf 590-592,633-635,646
+packages/proxy/src/__tests__/gate-every-attempt.test.ts
+  s_dcd2a22c3bf41b::t_7196d6c36fb108 22-28
+packages/proxy/src/handlers/__tests__/proxy-operations-family-refusal.test.ts
+  s_dcd2a22c3bf41b::t_8d7daa771e3c6d 225-230,264-269,306-311,337-342,383-386,390-395
+packages/proxy/src/handlers/proxy-operations.ts
+  s_dcd2a22c3bf41b::t_186dd0a69efd8b 2102-2105,2167,2170,2219,2222
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a3db688ea61a8ab3af95ae7be368b1f9e6066db8",
+  "prompts": {},
+  "sessions": {
+    "s_dcd2a22c3bf41b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "41b0059f-72d9-43e1-96fc-d89d519c3072",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
