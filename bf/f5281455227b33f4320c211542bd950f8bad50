@@ -4,7 +4,7 @@ packages/proxy/src/__tests__/gate-send-exact.test.ts
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.5",
-  "base_commit_sha": "687d28b4596ccd54bf802bf4933b97ee8e7b5873",
+  "base_commit_sha": "bff5281455227b33f4320c211542bd950f8bad50",
   "prompts": {},
   "sessions": {
     "s_13442e0384614b": {
