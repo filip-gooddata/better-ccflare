@@ -1,0 +1,19 @@
+packages/proxy/src/__tests__/local-429-marker-provenance.test.ts
+  s_060c3bc8a3198d::t_4f0722522bf61a 21,23-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "72c8456800b799239165acd2870ca98886f3ee4a",
+  "prompts": {},
+  "sessions": {
+    "s_060c3bc8a3198d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ef1f-608f-7563-b7d0-d3eba5506c43",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
