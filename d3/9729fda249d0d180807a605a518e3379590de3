@@ -1,0 +1,19 @@
+packages/proxy/src/__tests__/gate-send-exact.test.ts
+  s_e8551b80cfb351::t_d8f6f417cc8115 1-657
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d39729fda249d0d180807a605a518e3379590de3",
+  "prompts": {},
+  "sessions": {
+    "s_e8551b80cfb351": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ba0809aa-cb0f-4baa-846e-0482f46119e3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
