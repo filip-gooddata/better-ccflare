@@ -1,0 +1,19 @@
+packages/forecast/src/engine/__tests__/stop-chance.test.ts
+  s_9350e9483971b8::t_5c5056396f51fa 11,68-69,71-77,90,212-228
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "71cb17bd58e7845c1460d504a8b0289859d3c096",
+  "prompts": {},
+  "sessions": {
+    "s_9350e9483971b8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "69f95441-2a20-40ae-9c6f-da1846a87c7c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
