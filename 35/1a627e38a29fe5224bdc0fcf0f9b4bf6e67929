@@ -1,0 +1,33 @@
+packages/config/src/index.ts
+  s_36a9f11a9e40ac::t_ac1d11a7aa17b0 24-25,32-34,733,744-753
+packages/config/src/forecast-settings.test.ts
+  s_8eec4ca8a069d8::t_c6c325f3f21c06 503-508
+packages/config/src/forecast-settings.ts
+  s_8eec4ca8a069d8::t_7e1b4964f84ada 295-311
+packages/config/src/forecast-simulated-days-notice.test.ts
+  s_8eec4ca8a069d8::t_95af97436a65ab 1-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "351a627e38a29fe5224bdc0fcf0f9b4bf6e67929",
+  "prompts": {},
+  "sessions": {
+    "s_36a9f11a9e40ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ef10-9840-7a51-8063-939f0c23d71f",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_8eec4ca8a069d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "377fa8a6-9ed9-48f2-8f8a-91da4576fa67",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
