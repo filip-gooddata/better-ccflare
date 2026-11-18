@@ -1,0 +1,19 @@
+packages/database/src/repositories/account.repository.ts
+  s_2459701690c5df::t_f71c65c5772590 425-428,436-443
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cb8d2daa2090f0c7d59a05b13206917b0a4dee68",
+  "prompts": {},
+  "sessions": {
+    "s_2459701690c5df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b6385b87-3a30-49b6-9306-3289552c4853",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
