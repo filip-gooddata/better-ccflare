@@ -1,0 +1,29 @@
+docs/configuration.md
+  s_17cef68185814f::t_cd000af5310100 227,453
+docs/routing-architecture.md
+  s_a0da1288148d63::t_b733f5ed114706 33-35,43-44,90-99,216-218,275,307,397
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6e00811ee07564396d62dc8520bf15ae77c9595a",
+  "prompts": {},
+  "sessions": {
+    "s_17cef68185814f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "67ae8ef6-887c-47cc-831e-fb555873aa19",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_a0da1288148d63": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a64d4330-8f58-4b2e-a892-e725f7499567",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
