@@ -1,0 +1,19 @@
+packages/cli-commands/src/commands/__tests__/account-force-reset-keeps-holds.test.ts
+  s_2459701690c5df::t_3b89e297c67bbc 145-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4dbd4fa82604e469698877ba423e7c950e0ff396",
+  "prompts": {},
+  "sessions": {
+    "s_2459701690c5df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b6385b87-3a30-49b6-9306-3289552c4853",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
