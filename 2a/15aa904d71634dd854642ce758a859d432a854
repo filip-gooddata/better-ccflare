@@ -1,0 +1,19 @@
+packages/forecast/src/engine/__tests__/stop-chance.test.ts
+  s_5805c756c2ccc9::t_fbe6cb8c438e1e 184-194
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2a15aa904d71634dd854642ce758a859d432a854",
+  "prompts": {},
+  "sessions": {
+    "s_5805c756c2ccc9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edb8-c629-7e41-9e29-3957a192b870",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
