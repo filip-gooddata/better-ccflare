@@ -1,0 +1,21 @@
+packages/forecast/src/engine/__tests__/scenario-count.test.ts
+  s_95499c2fffc266::t_8825cd338c3297 4-10,12,71-76,199-253,282,348-377
+packages/forecast/src/engine/scenario-count.ts
+  s_95499c2fffc266::t_94c7de343fcfd1 50-53,182-185,192-193,203-206,222-223,300
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a0370d0ac7973860da138b99b4fe698de7d3811a",
+  "prompts": {},
+  "sessions": {
+    "s_95499c2fffc266": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b05df372-40be-44cf-af2d-8e78b689140e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
