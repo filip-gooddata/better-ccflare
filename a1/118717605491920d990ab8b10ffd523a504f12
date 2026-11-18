@@ -1,0 +1,29 @@
+packages/proxy/src/handlers/__tests__/limit-response.test.ts
+  s_7ef1a76e5b1700::t_421c12a2ec4090 486-519
+packages/proxy/src/handlers/limit-response.ts
+  s_1a3ce905bed7cf::t_11f9dd4b7b883b 306-311,359-379,381-394
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a1118717605491920d990ab8b10ffd523a504f12",
+  "prompts": {},
+  "sessions": {
+    "s_1a3ce905bed7cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1eea6-22a6-7551-8fbb-c48bbe3544be",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_7ef1a76e5b1700": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8412b1f9-a76d-4dcd-89da-3889d0d5300a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
