@@ -1,0 +1,25 @@
+packages/forecast/src/engine/__tests__/fixtures-sim.ts
+  s_8eec4ca8a069d8::t_0dbbe5d5c2eb82 208
+packages/forecast/src/engine/__tests__/measure-yield.test.ts
+  s_8eec4ca8a069d8::t_2735e01505d3c0 2,6,8-9
+packages/forecast/src/service/__tests__/forecast-worker-real.test.ts
+  s_8eec4ca8a069d8::t_22685184a41b73 3,121,123,127,129,131,144,152,169,177,280,282,286,288,290,305,308
+packages/forecast/src/service/__tests__/forecast-worker-runner.test.ts
+  s_8eec4ca8a069d8::t_5248a7d595400e 2,275-280,283,285,289,291,293,299-305,313,325-327,329
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d5720876671b5a4350d2eba89564ead4b15395ec",
+  "prompts": {},
+  "sessions": {
+    "s_8eec4ca8a069d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "377fa8a6-9ed9-48f2-8f8a-91da4576fa67",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
