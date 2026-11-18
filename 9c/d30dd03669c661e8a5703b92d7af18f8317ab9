@@ -1,0 +1,19 @@
+packages/forecast/src/engine/planner.ts
+  s_138f68520a5c02::t_66161391a0862b 363,412-413,415,422-423,605-609,619,621
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9cd30dd03669c661e8a5703b92d7af18f8317ab9",
+  "prompts": {},
+  "sessions": {
+    "s_138f68520a5c02": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ea32-010a-71a2-b36b-6b3753ced461",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
