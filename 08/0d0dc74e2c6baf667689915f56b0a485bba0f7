@@ -1,0 +1,51 @@
+packages/forecast/src/engine/__tests__/engine.test.ts
+  s_f12c89b8214e44::t_5848a21eaf311c 17
+packages/forecast/src/engine/__tests__/inputs.test.ts
+  s_f12c89b8214e44::t_2a8f6029fd698b 11
+packages/forecast/src/engine/__tests__/pace-wire.test.ts
+  s_f12c89b8214e44::t_aa29600dd638ab 23
+packages/forecast/src/engine/__tests__/profile.test.ts
+  s_f12c89b8214e44::t_3c7fb6e0e563d6 12
+packages/forecast/src/engine/__tests__/replay-2026-11-12.test.ts
+  s_f12c89b8214e44::t_66c90650ec5fe1 26,28
+packages/forecast/src/engine/__tests__/replay-2026-11-13.test.ts
+  s_f12c89b8214e44::t_e97dedca52a686 19
+packages/forecast/src/engine/__tests__/unavailable-detail.test.ts
+  s_f12c89b8214e44::t_80de6e572e66ac 4
+packages/forecast/src/engine/__tests__/weekend.test.ts
+  s_f12c89b8214e44::t_a5b8915bcfbb2a 14
+packages/forecast/src/engine/__tests__/weekly-cap.test.ts
+  s_f12c89b8214e44::t_7e9d2c4361ac88 19
+packages/forecast/src/engine/__tests__/window-instance.test.ts
+  s_f12c89b8214e44::t_bd73a046d5fd27 11
+packages/forecast/src/engine/engine.ts
+  s_f12c89b8214e44::t_c4542362dfed10 62
+packages/forecast/src/service/__tests__/forecast-worker-real.test.ts
+  s_f8efdc4266103d::t_70202779711ff1 7-12,143-147,179-183,201,210,222
+packages/forecast/src/service/__tests__/service-replay.test.ts
+  s_f12c89b8214e44::t_e681ec6527cd4d 22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "080d0dc74e2c6baf667689915f56b0a485bba0f7",
+  "prompts": {},
+  "sessions": {
+    "s_f12c89b8214e44": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1d7c809c-cd09-4413-983d-df82df1ae2b6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_f8efdc4266103d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "807484e8-63e3-4a46-99f8-c004d51bb59d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
