@@ -1,0 +1,29 @@
+packages/forecast/src/pace-export/__tests__/export.test.ts
+  s_21d8358dfca72d::t_656c74aec5c374 19-24,112-127,183-202,308-327
+packages/forecast/src/pace-export/__tests__/fixture.ts
+  s_21d8358dfca72d::t_339e6a15a31faa 1-2,47-90,98
+packages/forecast/src/pace-export/__tests__/load.test.ts
+  s_21d8358dfca72d::t_3847711a40d9a9 10,13-18,33-35,61,65-93,95-129
+packages/forecast/src/pace-export/format.ts
+  s_21d8358dfca72d::t_b92296092ef555 3,22-23,43,49-101,208
+packages/forecast/src/pace-export/load.ts
+  s_21d8358dfca72d::t_370dfc5305c0c3 6,19-20,29-30,55-84,119
+packages/forecast/src/service/service.ts
+  s_21d8358dfca72d::t_5079db43d5a9ae 500
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "97f35af3aec3b1e3f07769f20df63651e779b584",
+  "prompts": {},
+  "sessions": {
+    "s_21d8358dfca72d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c980613b-bdc8-48c0-8fd9-305cd0254185",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
