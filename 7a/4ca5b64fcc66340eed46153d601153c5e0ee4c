@@ -1,0 +1,19 @@
+packages/forecast/src/engine/pace/__tests__/nested.test.ts
+  s_67b37af76c8560::t_e6aab4ac4143e3 271-272
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7a4ca5b64fcc66340eed46153d601153c5e0ee4c",
+  "prompts": {},
+  "sessions": {
+    "s_67b37af76c8560": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8c381f6c-dcb8-4c76-b3c0-73972ccc568f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
