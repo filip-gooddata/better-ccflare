@@ -1,0 +1,21 @@
+packages/forecast/src/engine/learn/__tests__/partition-family.test.ts
+  s_f12c89b8214e44::t_2a88e7e392e448 2-3,7,12-15
+packages/forecast/src/engine/learn/partition-family.ts
+  s_f12c89b8214e44::t_6270de9d3687eb 1-2,10-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0c0c22377166885b8a91502528d6e3613bada95a",
+  "prompts": {},
+  "sessions": {
+    "s_f12c89b8214e44": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1d7c809c-cd09-4413-983d-df82df1ae2b6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
