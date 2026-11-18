@@ -1,0 +1,79 @@
+docs/routing-architecture.md
+  s_8c77087a97e54a::t_8d1ee6006c087c 345
+packages/forecast/src/engine/__tests__/engine-plan-worker.test.ts
+  s_8c77087a97e54a::t_cf689cef8bc354 1-164
+packages/forecast/src/engine/__tests__/engine.test.ts
+  s_8c77087a97e54a::t_64488772a0f87c 21,27,29,176-184,255-272,274-279,283-291,293-296,299-315,319-335,337-367
+packages/forecast/src/engine/__tests__/fixtures-engine.ts
+  s_8c77087a97e54a::t_d23d3535c33e3b 24-26,28-33,60-107
+packages/forecast/src/engine/__tests__/inputs.test.ts
+  s_8c77087a97e54a::t_b72fed6409c588 11,36-39
+packages/forecast/src/engine/__tests__/pace-wire.test.ts
+  s_8c77087a97e54a::t_63be17a94d62d8 20-26,138-141,154-167
+packages/forecast/src/engine/__tests__/plan-job.test.ts
+  s_8c77087a97e54a::t_f084acd66f2c79 1-255
+packages/forecast/src/engine/__tests__/plan-timeout.ts
+  s_8c77087a97e54a::t_dfa6c32a0d13b2 1-8
+packages/forecast/src/engine/__tests__/planner-grid.test.ts
+  s_8c77087a97e54a::t_10c0c6000e8553 1-442
+packages/forecast/src/engine/__tests__/planner.test.ts
+  s_8c77087a97e54a::t_4c9c1d6d93762b 85-87,89-90,92-93,95-96,98-99,114,124-127,137-141,190-193,405-407
+packages/forecast/src/engine/__tests__/profile.test.ts
+  s_8c77087a97e54a::t_22d9a4f5410667 12,16,22-25,31-43,59-86,88-90
+packages/forecast/src/engine/__tests__/replay-2026-11-12.test.ts
+  s_8c77087a97e54a::t_83ae6dfde20a51 18,26,28,31,35-36,38,40,72-88,91,98,100-102,105-106,112,115,128,130,134,137-140,143,146,154-164,171,173,176,185,192,195,199-200,222,226,228,230,241-242,252,257,259,263,274-278,285-286,297
+packages/forecast/src/engine/__tests__/replay-2026-11-13.test.ts
+  s_8c77087a97e54a::t_7d2b33f30c08a0 8,16-22,28,36-51,53-77,79-86
+packages/forecast/src/engine/__tests__/scenario-count.test.ts
+  s_8c77087a97e54a::t_dc9c2e6d7ba95f 1-436
+packages/forecast/src/engine/__tests__/score-tolerance.test.ts
+  s_8c77087a97e54a::t_b7468e69c68613 104-105
+packages/forecast/src/engine/__tests__/unavailable-detail.test.ts
+  s_8c77087a97e54a::t_bc147b4f75473b 4,6
+packages/forecast/src/engine/__tests__/weekend.test.ts
+  s_8c77087a97e54a::t_978c876793915c 14,18,44-57,84-98
+packages/forecast/src/engine/__tests__/weekly-cap.test.ts
+  s_8c77087a97e54a::t_bfef492b4851cc 17-22,115
+packages/forecast/src/engine/__tests__/window-instance.test.ts
+  s_8c77087a97e54a::t_62901479b4d3a5 11,13,185-196
+packages/forecast/src/engine/engine.ts
+  s_8c77087a97e54a::t_f5f3ffe2f6efea 7-11,53-60,62,73-89,98-104,171-174,178,196-203,309-334,338-339,341-346,348-352
+packages/forecast/src/engine/opening-grid.ts
+  s_8c77087a97e54a::t_5961389c25bdb4 1-75
+packages/forecast/src/engine/plan-job.ts
+  s_8c77087a97e54a::t_d912a72d21b3ef 1-147
+packages/forecast/src/engine/planner.ts
+  s_8c77087a97e54a::t_942af18865ed25 10,28-72,342,345,361-365,367,370,389-399,408,410-421,423,429-431,449-451,453-457,459-462,464-478,482,484,486-488,491,494,500-541,562-563,568-578,581-586,601-603,618-622,632,634,637-649,653-724,849,881,886-890,897-898,901-904,906
+packages/forecast/src/engine/scenario-count.ts
+  s_8c77087a97e54a::t_ab5b5d8ece6bb3 1-309
+packages/forecast/src/engine/scenarios.ts
+  s_8c77087a97e54a::t_47565612272472 190-194,204-210,274-281
+packages/forecast/src/service/__tests__/forecast-worker-real.test.ts
+  s_8c77087a97e54a::t_c00f09cb136da9 7-12,115-228
+packages/forecast/src/service/__tests__/service-replay.test.ts
+  s_8c77087a97e54a::t_65fa4a8192f115 7-12,22,26,40,42,134,164-169,171-187,189-197,199-210,212-216
+packages/forecast/src/service/forecast-worker-runner.ts
+  s_8c77087a97e54a::t_ac6eb3a946ccd6 1,3,23-35
+packages/forecast/src/service/forecast-worker.ts
+  s_8c77087a97e54a::t_77e6b0679a379b 2,17,19-26,28-41,44,47,49-54,56-58,66
+packages/forecast/src/service/service.ts
+  s_8c77087a97e54a::t_698ad436e73c88 29,61-62
+packages/forecast/src/spacing.ts
+  s_8c77087a97e54a::t_4591def173e4f6 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b3607c194cd7dc7bcaf580c11bb51ef26ad7f0ca",
+  "prompts": {},
+  "sessions": {
+    "s_8c77087a97e54a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee7b-0584-7e83-badb-34c751373625",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
