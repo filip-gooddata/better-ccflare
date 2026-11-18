@@ -1,0 +1,19 @@
+packages/forecast/src/engine/pace/__tests__/nested.test.ts
+  s_d80e7fe5c2320d::t_24ace25b7c23f2 244,270-272
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7cb45d75543d0b1b6f8229021e288fbc9bc53456",
+  "prompts": {},
+  "sessions": {
+    "s_d80e7fe5c2320d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee6e-6517-74e3-8b37-d6688879ff16",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
