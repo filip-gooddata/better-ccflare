@@ -1,0 +1,19 @@
+packages/http-api/src/handlers/__tests__/config.test.ts
+  s_1381a9b418adca::t_0fc60069da360a 45-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "81475fd62ef1355289a693ff9e52513caf2134bb",
+  "prompts": {},
+  "sessions": {
+    "s_1381a9b418adca": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6d7298f5-9638-40e0-b682-e837067504c7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
