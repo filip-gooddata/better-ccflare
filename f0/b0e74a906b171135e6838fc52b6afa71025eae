@@ -1,0 +1,19 @@
+packages/proxy/src/handlers/__tests__/overage-repeat-bench.test.ts
+  s_f3d8cc81c52b93::t_b2118f9dd20506 1-287
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f0b0e74a906b171135e6838fc52b6afa71025eae",
+  "prompts": {},
+  "sessions": {
+    "s_f3d8cc81c52b93": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1c335351-7bcd-4463-ad7c-d648ae65dd6f",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
