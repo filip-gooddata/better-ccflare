@@ -1,0 +1,39 @@
+packages/providers/src/usage-fetcher.ts
+  s_aaaf92c4afa9f7::t_02c6363731394a 1106-1115,1120-1128,1703,1730,1810,1830,1847-1856,1860-1886,1900-1901,1903-1908,1973
+packages/proxy/src/auto-refresh-scheduler.ts
+  s_eaf4e5d70c8597::t_4577472726ee3e 37,720-723,726-727,743-744
+packages/proxy/src/handlers/__tests__/header-mark-out.test.ts
+  s_aaaf92c4afa9f7::t_196161d7990d29 30,32,270,409-411,415
+packages/proxy/src/handlers/__tests__/overage-marks-bench.test.ts
+  s_aaaf92c4afa9f7::t_2559adeb12d896 1-634
+packages/proxy/src/handlers/limit-blocked.ts
+  s_eaf4e5d70c8597::t_feeb9ae07cc21d 28,334-337,346,353
+packages/proxy/src/handlers/response-processor.ts
+  s_aaaf92c4afa9f7::t_7dede097ae75df 25-29,617-627,632-633
+packages/proxy/src/handlers/header-mark-out.ts
+  s_aaaf92c4afa9f7::t_9879df14cc3eb6 9,24-29,213,217-239,302-312,339-340,350-356,359-440,446
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f257e52c69127b93a7940281d767765c53e1a0bb",
+  "prompts": {},
+  "sessions": {
+    "s_aaaf92c4afa9f7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "12a994c1-3e0d-4124-813c-ca1a4f68b511",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_eaf4e5d70c8597": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1eed6-4c6e-7bb3-86cc-f3e4865740e6",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
