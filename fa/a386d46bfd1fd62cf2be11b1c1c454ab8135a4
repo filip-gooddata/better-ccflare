@@ -1,0 +1,25 @@
+packages/proxy/src/__tests__/gate-every-attempt.test.ts
+  s_e8551b80cfb351::t_cc7e74e3f39d6e 265-282,412-413,433-434
+packages/proxy/src/handlers/limit-blocked.ts
+  s_e8551b80cfb351::t_6a319f07503d93 161,165-169,340-342,349,353,356,358,360-376
+packages/proxy/src/handlers/proxy-operations.ts
+  s_e8551b80cfb351::t_9816c06ef3394c 40,64,1460-1462,1474-1477,1479-1531,1536-1540,1544-1576,1581-1587,1589,1735-1747,1760-1764,1771-1772,1904-1905,1916-1922,1925,2189,2223,2286,2338,2357-2359,3502,3578-3585,3589-3592,3626,3967,4082,4347-4349
+packages/proxy/src/proxy.ts
+  s_e8551b80cfb351::t_64799df415f9dd 671-674,676-685,1477,1786
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "faa386d46bfd1fd62cf2be11b1c1c454ab8135a4",
+  "prompts": {},
+  "sessions": {
+    "s_e8551b80cfb351": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ba0809aa-cb0f-4baa-846e-0482f46119e3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
