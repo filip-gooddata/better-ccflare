@@ -1,0 +1,25 @@
+packages/forecast/src/pace-export/__tests__/export.test.ts
+  s_17cef68185814f::t_2716f091d60d57 125,194
+packages/forecast/src/pace-export/__tests__/fixture.ts
+  s_17cef68185814f::t_422e29cd4be449 64,84
+packages/forecast/src/pace-export/format.ts
+  s_17cef68185814f::t_604afad5d19cd1 75,98
+packages/forecast/src/pace-export/load.ts
+  s_17cef68185814f::t_8c4de083de1ebd 80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e788639030d4786d9f1fed8b2879d8108e4e8315",
+  "prompts": {},
+  "sessions": {
+    "s_17cef68185814f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "67ae8ef6-887c-47cc-831e-fb555873aa19",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
