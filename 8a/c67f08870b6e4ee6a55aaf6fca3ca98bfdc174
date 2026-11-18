@@ -1,0 +1,21 @@
+packages/forecast/src/engine/stops.ts
+  s_bced4999b4ac3f::t_4b327f74dc98c0 346-349
+packages/forecast/src/service/forecast-worker-runner.ts
+  s_bced4999b4ac3f::t_95dbf11afb2481 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8ac67f08870b6e4ee6a55aaf6fca3ca98bfdc174",
+  "prompts": {},
+  "sessions": {
+    "s_bced4999b4ac3f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee95-b3c1-71f0-9a12-8be78ae1aa1a",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
