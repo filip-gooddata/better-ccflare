@@ -1,0 +1,89 @@
+packages/core/src/strategy-full-limit.test.ts
+  s_519b1a57e5f991::t_f65acfad14433a 1-69
+packages/core/src/strategy.ts
+  s_8dafaa34cde1f0::t_38b5d80de9f595 32-33,56
+packages/http-api/src/handlers/__tests__/accounts-codex-extra-usage.test.ts
+  s_8dafaa34cde1f0::t_12c7f2251b8cd3 16-20,97,101,104,108-109,112,145
+packages/http-api/src/handlers/__tests__/extra-usage-surfaces.test.ts
+  s_8dafaa34cde1f0::t_d7daced77786ed 2-4,42,45,48,51,57,60-64,72,80-89,91-92
+packages/http-api/src/handlers/accounts.ts
+  s_8dafaa34cde1f0::t_a7039b5cb71145 187-189,447,688-689
+packages/http-api/src/handlers/health.ts
+  s_8dafaa34cde1f0::t_e51181b55e6e47 96
+packages/http-api/src/handlers/rate-limit-status.ts
+  s_8dafaa34cde1f0::t_56cb108dbd95b2 60-62
+packages/providers/src/__tests__/usage-snapshot-extra-usage.test.ts
+  s_a59de815a46d3b::t_575ef50774287b 2-7,117,122-126,128-132,134,136-139,142,144,147,149-151,155,157-160
+packages/providers/src/usage-fetcher.ts
+  s_58d6570775bc11::t_22eaf80d84ae5f 678-681,916-918,926-928
+packages/proxy/src/auto-refresh-scheduler.ts
+  s_8dafaa34cde1f0::t_1ccdfaa9ef4338 1737-1739
+packages/proxy/src/handlers/__tests__/account-selector-model-capacity.test.ts
+  s_47b1d69ba3964a::t_e7de9f1171b029 578,590
+packages/proxy/src/handlers/__tests__/extra-usage-admission.test.ts
+  s_8dafaa34cde1f0::t_dd3bde09911cb3 2-8,10-20,25-27,29,31-33,60,66,70-73,81,90-95,98,104-124,127-129,132-135,142-147,152-178,180-191,195-252,258-260,262-263
+packages/proxy/src/handlers/__tests__/limit-blocked.test.ts
+  s_8dafaa34cde1f0::t_b77ae826c4e360 288,298-300,303-318,398,408-410,513
+packages/proxy/src/handlers/__tests__/model-capacity.test.ts
+  s_8dafaa34cde1f0::t_615433a1ef9851 151-153,207,214,217,222,233,241
+packages/proxy/src/handlers/__tests__/usage-throttling.test.ts
+  s_8dafaa34cde1f0::t_160dd4c0d1dcab 455,458-460,468,483,487
+packages/proxy/src/handlers/account-selector.ts
+  s_58d6570775bc11::t_77fac9a3fdc367 616
+packages/proxy/src/handlers/limit-blocked.ts
+  s_58d6570775bc11::t_632cbb86eaaeec 46-50,54,112,127
+packages/proxy/src/handlers/model-capacity.ts
+  s_8dafaa34cde1f0::t_0300bbad7db638 1-2,21-23,80-84
+packages/proxy/src/handlers/proxy-operations.ts
+  s_8dafaa34cde1f0::t_abc59a6bd2e17a 4211,4268
+packages/proxy/src/handlers/usage-throttling.ts
+  s_8dafaa34cde1f0::t_bafe9b26f90d40 6,341-343,346,350,352
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "15dbf938dc78616e8ef63a1cb88e79f84ad7d014",
+  "prompts": {},
+  "sessions": {
+    "s_47b1d69ba3964a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee62-337b-7582-b967-b377206714a5",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_519b1a57e5f991": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "17dc275e-1c05-41f8-aae4-f72ec3a266a6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_58d6570775bc11": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee62-2dc9-7f12-9ab2-66f805704c89",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_8dafaa34cde1f0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7bec724d-90e9-44f3-a243-32dd59af1978",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_a59de815a46d3b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c7854650-550e-4c5a-8f34-45368399f2f3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
