@@ -4,7 +4,7 @@ packages/database/src/repositories/account.repository.ts
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.5",
-  "base_commit_sha": "cb8d2daa2090f0c7d59a05b13206917b0a4dee68",
+  "base_commit_sha": "220a032769214c4a8ba531e24209139bb3b09f02",
   "prompts": {},
   "sessions": {
     "s_2459701690c5df": {
