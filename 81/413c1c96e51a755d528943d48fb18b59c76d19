@@ -1,0 +1,33 @@
+packages/providers/src/usage-fetcher.ts
+  s_7ef1a76e5b1700::t_990db0c3808bee 1636-1640,1642-1650
+packages/proxy/src/handlers/rate-limit-cooldown.ts
+  s_7ef1a76e5b1700::t_4d537257b05975 319-321
+packages/proxy/src/handlers/__tests__/header-mark-out.test.ts
+  s_6d22fa977bcd47::t_930993ea2bedf2 431-513,596-616
+packages/proxy/src/handlers/header-mark-out.ts
+  s_6d22fa977bcd47::t_a8c15ba9f3a6a4 106-113,115-119,123-129,135-152,175,179,266
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "81413c1c96e51a755d528943d48fb18b59c76d19",
+  "prompts": {},
+  "sessions": {
+    "s_6d22fa977bcd47": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee9d-e7d2-7542-97fa-029ca18aff6b",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_7ef1a76e5b1700": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8412b1f9-a76d-4dcd-89da-3889d0d5300a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
