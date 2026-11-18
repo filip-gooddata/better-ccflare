@@ -1,0 +1,25 @@
+docs/routing-architecture.md
+  s_7ef1a76e5b1700::t_7312f8703ab2cf 427
+packages/proxy/src/__tests__/all-limited-forward.test.ts
+  s_7ef1a76e5b1700::t_797acaed46c52b 745-747
+packages/proxy/src/handlers/__tests__/header-mark-out.test.ts
+  s_7ef1a76e5b1700::t_bb28ad0708de01 18-21,28-31,267,372,379,390-430
+packages/proxy/src/handlers/header-mark-out.ts
+  s_7ef1a76e5b1700::t_e5c4ed6e5793da 1,9,81-84,87-90,92-94,96-113,115-116,224,228-239,261-262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d5037645528e513ff96a647450694957e7fd8946",
+  "prompts": {},
+  "sessions": {
+    "s_7ef1a76e5b1700": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8412b1f9-a76d-4dcd-89da-3889d0d5300a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
