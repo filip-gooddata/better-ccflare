@@ -1,0 +1,159 @@
+docs/configuration.md
+  s_5d1599dfcc4e73::t_862b1692a30737 583
+packages/config/src/forecast-settings.test.ts
+  s_5d1599dfcc4e73::t_1f7f71ac96f429 80-89,492-508
+packages/config/src/forecast-settings.ts
+  s_5d1599dfcc4e73::t_8f494c23a999b2 8,53
+packages/forecast/src/engine/__tests__/days.test.ts
+  s_5d1599dfcc4e73::t_771029fe059e73 16,23-24,305-308,314-387,471-486
+packages/forecast/src/engine/__tests__/engine.test.ts
+  s_5d1599dfcc4e73::t_7e8194403f39fe 15,387-401
+packages/forecast/src/engine/__tests__/fixtures-sim.ts
+  s_5d1599dfcc4e73::t_c9838177538aba 98
+packages/forecast/src/engine/__tests__/inputs.test.ts
+  s_5d1599dfcc4e73::t_40702dc59c3e1f 7,11,13-19,87-180
+packages/forecast/src/engine/__tests__/planner.test.ts
+  s_5d1599dfcc4e73::t_941539538b82b4 2-3,9,524-564
+packages/forecast/src/engine/__tests__/scenarios.test.ts
+  s_5d1599dfcc4e73::t_1581d521f03c96 19,529,576,788,884-1077
+packages/forecast/src/engine/__tests__/unavailable-detail.test.ts
+  s_5d1599dfcc4e73::t_8d03f5e3226e9c 29-30
+packages/forecast/src/engine/days.ts
+  s_5d1599dfcc4e73::t_16969ce8f06009 11,13-14,16-21,26-32,44-50,58-61,65-69,82,134-138,142-157,169,172,185-188
+packages/forecast/src/engine/engine.ts
+  s_5d1599dfcc4e73::t_0bb5d05144730e 12,36,38,40,43,47,68-73,153-175,217,219-220,231,234,244-252,268,417-419
+packages/forecast/src/engine/learn/__tests__/c-rows.test.ts
+  s_5d1599dfcc4e73::t_6341a5236db3ff 1-376
+packages/forecast/src/engine/learn/__tests__/daily.test.ts
+  s_5d1599dfcc4e73::t_e3ca1772104ecd 1-106
+packages/forecast/src/engine/learn/__tests__/daytypes-nested.test.ts
+  s_5d1599dfcc4e73::t_2829e6efa6385c 1-142
+packages/forecast/src/engine/learn/__tests__/daytypes.test.ts
+  s_5d1599dfcc4e73::t_1ce73c8c24bea7 1-92
+packages/forecast/src/engine/learn/__tests__/demand-rows.test.ts
+  s_5d1599dfcc4e73::t_56d01b195a615d 1-372
+packages/forecast/src/engine/learn/__tests__/fit-hook.test.ts
+  s_5d1599dfcc4e73::t_af1d1c94d53478 1-19
+packages/forecast/src/engine/learn/__tests__/partition-family.test.ts
+  s_5d1599dfcc4e73::t_0b906fdb2e1913 1-119
+packages/forecast/src/engine/learn/__tests__/select-m.test.ts
+  s_5d1599dfcc4e73::t_5231196fef34a2 1-56
+packages/forecast/src/engine/learn/__tests__/select.test.ts
+  s_5d1599dfcc4e73::t_f5e651275ae348 1-248
+packages/forecast/src/engine/learn/__tests__/workstart.test.ts
+  s_5d1599dfcc4e73::t_0101ee8f7f04be 1-202
+packages/forecast/src/engine/learn/daily.ts
+  s_5d1599dfcc4e73::t_b04318b825f003 1-100
+packages/forecast/src/engine/learn/fit-hook.ts
+  s_5d1599dfcc4e73::t_c178a63399e803 1-44
+packages/forecast/src/engine/learn/index.ts
+  s_5d1599dfcc4e73::t_fc9fa85e58c28c 1-132
+packages/forecast/src/engine/learn/partition-family.ts
+  s_5d1599dfcc4e73::t_705f1934ee2bbe 1-140
+packages/forecast/src/engine/learn/partition.ts
+  s_5d1599dfcc4e73::t_07070d46468e05 1-25
+packages/forecast/src/engine/learn/rows/bandwidth.ts
+  s_5d1599dfcc4e73::t_5f897f83761663 1-91
+packages/forecast/src/engine/learn/rows/c-scenario.ts
+  s_5d1599dfcc4e73::t_0ed12b6988a852 1-86
+packages/forecast/src/engine/learn/rows/daytypes.ts
+  s_5d1599dfcc4e73::t_2bab4208be4e78 1-68
+packages/forecast/src/engine/learn/rows/demand-crps.ts
+  s_5d1599dfcc4e73::t_78a2d60538fcf6 1-191
+packages/forecast/src/engine/learn/rows/halflife.ts
+  s_5d1599dfcc4e73::t_984d5ca32a52d8 1-50
+packages/forecast/src/engine/learn/rows/jitter.ts
+  s_5d1599dfcc4e73::t_0110b5fca9a007 1-260
+packages/forecast/src/engine/learn/rows/lookback.ts
+  s_5d1599dfcc4e73::t_a282c1535b330c 1-43
+packages/forecast/src/engine/learn/rows/pool.ts
+  s_5d1599dfcc4e73::t_f08483a2fe1410 1-44
+packages/forecast/src/engine/learn/rows/present.ts
+  s_5d1599dfcc4e73::t_efa06b92cfdec9 1-11
+packages/forecast/src/engine/learn/rows/workstart-sample.ts
+  s_5d1599dfcc4e73::t_e20764fffff4e2 1-14
+packages/forecast/src/engine/learn/rows/workstart-share.ts
+  s_5d1599dfcc4e73::t_6d493dc34649a7 1-14
+packages/forecast/src/engine/learn/rows/workstart.ts
+  s_5d1599dfcc4e73::t_99ab7788dbb0fa 1-143
+packages/forecast/src/engine/learn/select.ts
+  s_5d1599dfcc4e73::t_4db26cadda5ac0 1-108
+packages/forecast/src/engine/learn/types.ts
+  s_5d1599dfcc4e73::t_577c13ef4de82b 1-127
+packages/forecast/src/engine/pace/__tests__/nested.test.ts
+  s_5d1599dfcc4e73::t_18d601daad18af 1-375
+packages/forecast/src/engine/pace/__tests__/partition.test.ts
+  s_5d1599dfcc4e73::t_63e25f95668cc1 1-167
+packages/forecast/src/engine/pace/apply.ts
+  s_5d1599dfcc4e73::t_d55595a012d6c7 33-34,39,42,46,55
+packages/forecast/src/engine/pace/calendar.ts
+  s_5d1599dfcc4e73::t_c14ebe6dc51b58 14-81,143,159
+packages/forecast/src/engine/pace/fit.ts
+  s_5d1599dfcc4e73::t_bb209ae8717e91 6-8,55-60,147,155-171,177,182-218,220-281,287-289,294-295,308-320,325,327-338,342,348-362,364,374,383-387,409-416,673,712-804,814,817-894
+packages/forecast/src/engine/pace/grammar.ts
+  s_5d1599dfcc4e73::t_513648d5d91e63 1,74-77,82,85-88,91,122-125
+packages/forecast/src/engine/pace/types.ts
+  s_5d1599dfcc4e73::t_49d3c8b652b29a 74-85,100-101
+packages/forecast/src/engine/planner.ts
+  s_1ad8945a424568::t_6172e61628065c 7-14,396-406,412,581,584-585,597,662
+packages/forecast/src/engine/scenarios.ts
+  s_5d1599dfcc4e73::t_4f6d33e7be7964 8,10-12,69-70,78-82,123-203,252-253,270-272,301-304,328-331,342
+packages/forecast/src/service/__tests__/f2-learn-log.test.ts
+  s_5d1599dfcc4e73::t_f1ead65f24a52e 1-244
+packages/forecast/src/service/__tests__/fixtures/test-forecast-worker.ts
+  s_5d1599dfcc4e73::t_70de78b1e553b1 1,10-11,35-54
+packages/forecast/src/service/__tests__/forecast-jobs.test.ts
+  s_5d1599dfcc4e73::t_605aeeafe00aef 1-211
+packages/forecast/src/service/__tests__/forecast-worker-real.test.ts
+  s_5d1599dfcc4e73::t_234ce8515d2f2e 2,4,7-10,25-33,45,49-61,76,114-118,132,141-144,147-171,176-218
+packages/forecast/src/service/__tests__/forecast-worker-runner.test.ts
+  s_5d1599dfcc4e73::t_e93e092adff376 3,8-11,23-30,41-48,53-60,71,82,91-99,106-109,131,143,151,157-220,222-256,267,297-304
+packages/forecast/src/service/__tests__/log-lines.test.ts
+  s_5d1599dfcc4e73::t_e2eec00c38ca25 214-242
+packages/forecast/src/service/__tests__/service.test.ts
+  s_5d1599dfcc4e73::t_c13a53b4fba10f 9-14,69,71,75,260,2276-2294,2299-2307,2310-2311,2313-2316,2318-2349,2353-2358,2360-2361,2372,2393-2394,2402-2408,2429-2434,2459-2464,2470-2475,2491-2496,2506-2511,2577-3004
+packages/forecast/src/service/f2-learn-log.ts
+  s_5d1599dfcc4e73::t_d96b6c4435b040 1-83
+packages/forecast/src/service/forecast-jobs.ts
+  s_5d1599dfcc4e73::t_8ea2f49928ee59 1-94
+packages/forecast/src/service/forecast-worker-runner.ts
+  s_5d1599dfcc4e73::t_fa5b61b2a66a62 2-7,12-25,32-36,38-50,52
+packages/forecast/src/service/forecast-worker.ts
+  s_5d1599dfcc4e73::t_ba02a424688eb1 1-2,28-30,38
+packages/forecast/src/service/log-lines.ts
+  s_5d1599dfcc4e73::t_55c9db0597ff4c 120-123,138-140,180
+packages/forecast/src/service/pace-refit-runner.ts
+  s_5d1599dfcc4e73::t_b2907a1c90d542 1-6,11,30-35,37-51,56-60,64-69,71-87,90-115,120-121,124-150,154,156-160
+packages/forecast/src/service/service.ts
+  s_5d1599dfcc4e73::t_3c9e5d4fcb112a 1-6,50,62,79-101,214-249,434,465,468,503-511,513,516-520,522-555
+packages/forecast/src/sessions/__tests__/session-tracker.test.ts
+  s_5d1599dfcc4e73::t_1b66588aae05d5 161-222
+packages/forecast/src/sessions/session-tracker.ts
+  s_5d1599dfcc4e73::t_b8caf51d9002ac 67,69,71-73,84
+packages/forecast/src/types.ts
+  s_5d1599dfcc4e73::t_90f38c66d9d12f 9,17-19,148-149,226-227
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0b5cebe14f5a7928dec2a7ead4924626cfec34ec",
+  "prompts": {},
+  "sessions": {
+    "s_1ad8945a424568": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a310d1f7-650d-4cd8-a243-7fd7145b6b79",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_5d1599dfcc4e73": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2da7f609-4594-43dc-a829-983cf0e11e6b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
