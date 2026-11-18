@@ -1,0 +1,19 @@
+packages/forecast/src/service/__tests__/forecast-worker-real.test.ts
+  s_7903f1bdb8ff58::t_c2c1d068476f46 14-22,34,38-50,65,116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f350dc562d704af5a6a8f5ec118eb6a62585e9e3",
+  "prompts": {},
+  "sessions": {
+    "s_7903f1bdb8ff58": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fdca3dfa-b558-47f3-bab9-e26d789bf5b4",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
