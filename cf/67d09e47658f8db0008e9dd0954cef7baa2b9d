@@ -1,0 +1,31 @@
+packages/proxy/src/__tests__/all-limited-forward.test.ts
+  s_a064b3253a3329::t_9c34d09c8503eb 385-391,398-411,547,565,860,1215
+packages/proxy/src/handlers/__tests__/limit-blocked-cooldown-answer.test.ts
+  s_a064b3253a3329::t_9394eacaa7264e 1-85
+packages/proxy/src/handlers/__tests__/limit-response.test.ts
+  s_a064b3253a3329::t_481a61596a9840 4,550-769
+packages/proxy/src/handlers/__tests__/model-capacity.test.ts
+  s_a064b3253a3329::t_e42faf154f399f 665,680,718-772
+packages/proxy/src/handlers/limit-blocked.ts
+  s_a064b3253a3329::t_0692c689ae3876 29,376-380,387-393
+packages/proxy/src/handlers/limit-response.ts
+  s_a064b3253a3329::t_4ccf47e685537d 1,43,85-90,94,121-151,155,166-170,224-225,267-268,314-317,322,325-329,336,338-339,346-348,350-351,356-363,370-371,410,435,439,455-472,474-483,495-505,507
+packages/proxy/src/handlers/model-capacity.ts
+  s_a064b3253a3329::t_f36585c4f71f1d 4,6,418-420,425-430
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cf67d09e47658f8db0008e9dd0954cef7baa2b9d",
+  "prompts": {},
+  "sessions": {
+    "s_a064b3253a3329": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fc93742f-1ab8-4d2d-8c01-21bd6b972771",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
