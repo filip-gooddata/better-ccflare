@@ -1,0 +1,19 @@
+docs/cli.md
+  s_88a2570889ed2e::t_049bb843d35d02 214-215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ad8646e96f4bab05a4b2b885290f54adb4c13f2a",
+  "prompts": {},
+  "sessions": {
+    "s_88a2570889ed2e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f05b8c10-8ba9-492d-86d6-57d45c3b5936",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
