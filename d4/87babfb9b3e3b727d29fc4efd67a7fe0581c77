@@ -1,0 +1,19 @@
+apps/server/src/server.ts
+  s_9fd5d0b6707871::t_38f3c42944c082 70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d487babfb9b3e3b727d29fc4efd67a7fe0581c77",
+  "prompts": {},
+  "sessions": {
+    "s_9fd5d0b6707871": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b46868b8-c6e7-4e60-8857-c20bf21548af",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
