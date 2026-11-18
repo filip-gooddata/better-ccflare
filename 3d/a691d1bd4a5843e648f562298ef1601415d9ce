@@ -1,0 +1,29 @@
+packages/proxy/src/__tests__/full-account-local-429.test.ts
+  s_5d1599dfcc4e73::t_ed498ebfbc8353 1-557
+packages/proxy/src/handlers/__tests__/account-selector-model-capacity.test.ts
+  s_0b8927bfdb37ae::t_210277cf354522 398,400,402-405,412
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3da691d1bd4a5843e648f562298ef1601415d9ce",
+  "prompts": {},
+  "sessions": {
+    "s_0b8927bfdb37ae": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "98128ba3-f741-4b4b-83f8-ffc8f450b53e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_5d1599dfcc4e73": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2da7f609-4594-43dc-a829-983cf0e11e6b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
