@@ -1,0 +1,63 @@
+packages/forecast/src/engine/__tests__/engine-plan-worker.test.ts
+  s_e03e5096e35722::t_8122e9a7d08d80 9-10,41,44,49,82-84,86,118-164
+packages/forecast/src/engine/__tests__/engine.test.ts
+  s_e03e5096e35722::t_15c8b2f74f19d7 15,25,258-261
+packages/forecast/src/engine/__tests__/fixtures-engine.ts
+  s_e03e5096e35722::t_b98e3ae22545ea 24-26,28-33,60-107
+packages/forecast/src/engine/__tests__/inputs.test.ts
+  s_e03e5096e35722::t_794349072f7c74 11,36-39
+packages/forecast/src/engine/__tests__/pace-wire.test.ts
+  s_e03e5096e35722::t_ea97430852da14 20-25,138-141,157
+packages/forecast/src/engine/__tests__/profile.test.ts
+  s_e03e5096e35722::t_09ff5a6330b3d4 10,22-25,34
+packages/forecast/src/engine/__tests__/unavailable-detail.test.ts
+  s_e03e5096e35722::t_92923553911949 4,6
+packages/forecast/src/engine/__tests__/weekend.test.ts
+  s_e03e5096e35722::t_8b803e84dea650 11,47,87
+packages/forecast/src/engine/__tests__/weekly-cap.test.ts
+  s_e03e5096e35722::t_4a612fb38208ad 17-22,115
+packages/forecast/src/engine/__tests__/window-instance.test.ts
+  s_e03e5096e35722::t_d6bd12b4963c5b 11,185
+packages/forecast/src/engine/engine.ts
+  s_485657e772e940::t_dc28334c485608 59,61,79-88,99-104,171-174,178,196-203,317,321-325,339,341-346,348-352
+packages/forecast/src/engine/plan-job.ts
+  s_7e0900ca26654b::t_4025a3fd45502f 8-19,47-55,57-60,64,67,72,74-92,95-98,101,103-127
+packages/forecast/src/service/forecast-worker-runner.ts
+  s_e03e5096e35722::t_d115bff4ad2f66 3,24-26,29-33
+packages/forecast/src/service/forecast-worker.ts
+  s_7e0900ca26654b::t_77f14cc963a950 34,38
+packages/forecast/src/engine/__tests__/plan-job.test.ts
+  s_e03e5096e35722::t_37a1e51f91ab9e 11,13,15,17-79,109,137,185-255
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6b78d8f9b43d07cf6ce6f560dab5974a1ab4c453",
+  "prompts": {},
+  "sessions": {
+    "s_485657e772e940": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee05-9280-7192-8782-c1232df01b9a",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_7e0900ca26654b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee05-3716-72e0-aed0-f6972b7fd0ce",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_e03e5096e35722": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b886cb59-f50d-48b9-bd2b-6058a56293a4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
