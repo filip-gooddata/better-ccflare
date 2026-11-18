@@ -1,0 +1,49 @@
+packages/proxy/src/__tests__/all-limited-forward.test.ts
+  s_71c6c9822e8ab4::t_800bcc13d78a6c 500,513-520
+packages/proxy/src/__tests__/family-block-routing.test.ts
+  s_01199df965e399::t_0e1fa402798eac 346,357,359-365
+packages/proxy/src/__tests__/proxy-model-capacity.test.ts
+  s_01199df965e399::t_f098178379e096 122,126-134,344-347
+packages/proxy/src/handlers/__tests__/account-selector-family-block.test.ts
+  s_71c6c9822e8ab4::t_93525bc8174121 295-296,303,307-311
+packages/proxy/src/handlers/__tests__/limit-response.test.ts
+  s_01199df965e399::t_462eaeb7a594ef 1-514
+packages/proxy/src/handlers/__tests__/model-capacity.test.ts
+  s_01199df965e399::t_07410b4ad216f0 3-7,521-522,524,528-544,548-549,551-567,570,578-605,608-611,615-617,620-622,626-628,631-633,637-639,643-651,655,658-659
+packages/proxy/src/handlers/__tests__/proxy-operations-limit-refusal-capture.test.ts
+  s_01199df965e399::t_4aebe7503efc3b 1-282
+packages/proxy/src/handlers/__tests__/usage-throttling.test.ts
+  s_01199df965e399::t_a767644822c902 3,376-436
+packages/proxy/src/handlers/limit-response.ts
+  s_01199df965e399::t_4dacabce4719d0 1-438
+packages/proxy/src/handlers/model-capacity.ts
+  s_71c6c9822e8ab4::t_fe510f08d33d96 6-9,391-397,401-409,414-423
+packages/proxy/src/handlers/proxy-operations.ts
+  s_01199df965e399::t_64bc61f1ca65ac 97,1518-1524,1527-1536,1543-1555
+packages/proxy/src/handlers/usage-throttling.ts
+  s_71c6c9822e8ab4::t_151d121c676d9b 11-14,377-387,389-390,409-439
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "62eecd1372837e524af224816b79114ae7e4f902",
+  "prompts": {},
+  "sessions": {
+    "s_01199df965e399": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee6b-4212-7040-af04-e1b179bc3543",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_71c6c9822e8ab4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fac10c1b-4186-4323-bf90-998f715a495b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
