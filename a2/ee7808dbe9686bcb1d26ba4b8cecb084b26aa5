@@ -1,0 +1,19 @@
+docs/routing-architecture.md
+  s_5d1599dfcc4e73::t_0042173c85c9e1 216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a2ee7808dbe9686bcb1d26ba4b8cecb084b26aa5",
+  "prompts": {},
+  "sessions": {
+    "s_5d1599dfcc4e73": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2da7f609-4594-43dc-a829-983cf0e11e6b",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
