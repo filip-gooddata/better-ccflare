@@ -1,0 +1,41 @@
+packages/forecast/src/engine/learn/__tests__/daytypes.test.ts
+  s_1d1d56bad5507d::t_07742d0a55f916 1-92
+packages/forecast/src/engine/learn/__tests__/fit-hook.test.ts
+  s_1d1d56bad5507d::t_ca64847fbcc76b 1-19
+packages/forecast/src/engine/learn/__tests__/partition-family.test.ts
+  s_1d1d56bad5507d::t_e31c48dd3cdae9 1-112
+packages/forecast/src/engine/learn/fit-hook.ts
+  s_1d1d56bad5507d::t_ace292da37a035 4-8,15,26-28
+packages/forecast/src/engine/learn/partition-family.ts
+  s_1d1d56bad5507d::t_e1d8f923492ebe 1-135
+packages/forecast/src/engine/learn/rows/daytypes.ts
+  s_1d1d56bad5507d::t_bf67833c41f46a 1-2,5-31
+packages/forecast/src/engine/pace/__tests__/partition.test.ts
+  s_1d1d56bad5507d::t_839a19a15ff263 1-167
+packages/forecast/src/engine/pace/apply.ts
+  s_1d1d56bad5507d::t_14931f27e120f4 33-34,39,42,46,55
+packages/forecast/src/engine/pace/calendar.ts
+  s_1d1d56bad5507d::t_bc58e3b6dd978d 14-81,143,159
+packages/forecast/src/engine/pace/fit.ts
+  s_1d1d56bad5507d::t_3b214242b51618 6-8,55-60,155-164,173,185-186,192,211-233,238,240-250,254,274,284,293-297,319-325,582,621-710,720
+packages/forecast/src/engine/pace/grammar.ts
+  s_1d1d56bad5507d::t_9486bb5f24b210 1,114-117
+packages/forecast/src/engine/pace/types.ts
+  s_1d1d56bad5507d::t_a0f6dbc63da665 74-85,100-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bb057d756f475d48cee48860b7f4bea1abf20bde",
+  "prompts": {},
+  "sessions": {
+    "s_1d1d56bad5507d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e33d43fc-cc9b-43d5-93db-67b9266b226b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
