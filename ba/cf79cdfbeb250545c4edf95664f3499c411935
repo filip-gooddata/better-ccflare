@@ -1,0 +1,23 @@
+docs/routing-architecture.md
+  s_c8ae1b1d6cb26a::t_248236c3a45f6f 433
+packages/database/src/repositories/account.repository.ts
+  s_c8ae1b1d6cb26a::t_09a7000dff6883 27-29,39-40,433-437
+packages/proxy/src/handlers/rate-limit-cooldown.ts
+  s_c8ae1b1d6cb26a::t_26eecd92722680 417-426,428-431
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bacf79cdfbeb250545c4edf95664f3499c411935",
+  "prompts": {},
+  "sessions": {
+    "s_c8ae1b1d6cb26a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3bd0fed2-de7b-49cc-878e-891ecb02995e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
