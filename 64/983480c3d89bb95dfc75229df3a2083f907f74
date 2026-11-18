@@ -1,0 +1,23 @@
+packages/proxy/src/handlers/__tests__/header-mark-out.test.ts
+  s_7ef1a76e5b1700::t_4bfff1759f28c4 25,442-468
+packages/proxy/src/handlers/header-mark-out.ts
+  s_7ef1a76e5b1700::t_46314896fac447 27-46,131-133,144,184-189,233,317
+packages/proxy/src/handlers/proxy-operations.ts
+  s_7ef1a76e5b1700::t_88af2e8aede6b9 97-100,2718,3442
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "64983480c3d89bb95dfc75229df3a2083f907f74",
+  "prompts": {},
+  "sessions": {
+    "s_7ef1a76e5b1700": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8412b1f9-a76d-4dcd-89da-3889d0d5300a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
