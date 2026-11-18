@@ -1,0 +1,21 @@
+packages/proxy/src/__tests__/auto-refresh-limit-refusal-not-counted.test.ts
+  s_72833ea11709df::t_fd83985e595969 1-241
+packages/proxy/src/auto-refresh-scheduler.ts
+  s_72833ea11709df::t_27fbf0c1e5dc1c 37,56-68,119-122,213,870-886,1578-1584,1831-1842
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cf2984bb0a0198423a92117ff6d5415d7309970b",
+  "prompts": {},
+  "sessions": {
+    "s_72833ea11709df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ce77d94c-c2a1-4717-9dfc-7fca3cd49aff",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
