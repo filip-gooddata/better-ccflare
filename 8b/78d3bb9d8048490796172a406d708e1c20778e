@@ -1,0 +1,21 @@
+docs/api-http.md
+  s_1dc36e27bd4f93::t_e140b77b134995 919-920
+docs/configuration.md
+  s_1dc36e27bd4f93::t_4757127d552dd7 464-465
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8b78d3bb9d8048490796172a406d708e1c20778e",
+  "prompts": {},
+  "sessions": {
+    "s_1dc36e27bd4f93": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1eecf-3629-7770-9de6-5133cb6dac57",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
