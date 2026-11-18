@@ -1,0 +1,19 @@
+docs/configuration.md
+  s_a59de815a46d3b::t_27e0cee8f29953 583
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "faedb58ad4723d2bffe2cd586902599f5c2f5aa1",
+  "prompts": {},
+  "sessions": {
+    "s_a59de815a46d3b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c7854650-550e-4c5a-8f34-45368399f2f3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
