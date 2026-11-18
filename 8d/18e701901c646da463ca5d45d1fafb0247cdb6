@@ -1,0 +1,31 @@
+packages/forecast/src/engine/__tests__/pace-wire.test.ts
+  s_af0df3b6569878::t_1a1d869153bf79 21,148-161
+packages/forecast/src/engine/__tests__/planner-grid.test.ts
+  s_59b741d46a7948::t_2ccb7b8d2e0119 3
+packages/forecast/src/engine/__tests__/window-instance.test.ts
+  s_af0df3b6569878::t_a51cbee1e58eb3 13,187-196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8d18e701901c646da463ca5d45d1fafb0247cdb6",
+  "prompts": {},
+  "sessions": {
+    "s_59b741d46a7948": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edc6-2253-7980-9aea-ec0403de05cc",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_af0df3b6569878": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edca-8418-7090-bf42-0cf4f232fdeb",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
