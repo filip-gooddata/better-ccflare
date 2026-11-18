@@ -1,0 +1,23 @@
+packages/cli-commands/src/commands/__tests__/account-force-reset-keeps-holds.test.ts
+  s_8207fd576c6def::t_614b255e0931c0 74-80,128-130
+packages/cli-commands/src/commands/account.ts
+  s_8207fd576c6def::t_08f2de0af599db 2547
+packages/database/src/database-operations.ts
+  s_8207fd576c6def::t_81f3991f725040 1423
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5e2c393687a34190849289629b35506b8b35ca75",
+  "prompts": {},
+  "sessions": {
+    "s_8207fd576c6def": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ef4b-0082-7572-8828-f6ac06dca75a",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
