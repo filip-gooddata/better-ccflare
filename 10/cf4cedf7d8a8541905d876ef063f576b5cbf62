@@ -1,0 +1,63 @@
+packages/forecast/src/engine/learn/__tests__/daytypes-nested.test.ts
+  s_f12c89b8214e44::t_60985d6228ee00 1-142
+packages/forecast/src/engine/learn/__tests__/select-m.test.ts
+  s_e03e5096e35722::t_6f48a4c848b055 1-56
+packages/forecast/src/engine/learn/fit-hook.ts
+  s_f12c89b8214e44::t_644c776bb073ac 3,10,34-44
+packages/forecast/src/engine/learn/index.ts
+  s_f12c89b8214e44::t_1fe8adcfc8228e 2,4,13,22,49-61,63-89
+packages/forecast/src/engine/learn/rows/daytypes.ts
+  s_f12c89b8214e44::t_b3177e0fd85ad8 3-26,35,44-66
+packages/forecast/src/engine/learn/select.ts
+  s_f12c89b8214e44::t_b25b46f6833b59 18,85-89
+packages/forecast/src/engine/learn/types.ts
+  s_f12c89b8214e44::t_4f71a63f8c0613 29-34,78-79,82-87,118-127
+packages/forecast/src/engine/pace/__tests__/nested.test.ts
+  s_f12c89b8214e44::t_8576ee5a037c55 1-197
+packages/forecast/src/engine/pace/fit.ts
+  s_f12c89b8214e44::t_dc29f462e385ae 155-162,165-166,182-265,296,321,332-346,395,702-703,766-767,801-880
+packages/forecast/src/service/__tests__/f2-learn-log.test.ts
+  s_f12c89b8214e44::t_70f5784213f69c 199-205,210-228
+packages/forecast/src/service/__tests__/forecast-jobs.test.ts
+  s_e03e5096e35722::t_3ed262a563e33f 131-137,149-155,161-162,165-210
+packages/forecast/src/service/__tests__/forecast-worker-real.test.ts
+  s_f12c89b8214e44::t_2b9f9a13cae568 170-212
+packages/forecast/src/service/__tests__/forecast-worker-runner.test.ts
+  s_f12c89b8214e44::t_dce3b083c1e5d1 241-242,252-254
+packages/forecast/src/service/__tests__/service.test.ts
+  s_f12c89b8214e44::t_596edaf7e6a13c 2310-2311,2323-2328,2792-2798,2825-2831,2864-2870,2877-2883,2898-2946
+packages/forecast/src/service/f2-learn-log.ts
+  s_f12c89b8214e44::t_710f4532fc24ca 68-70,79
+packages/forecast/src/service/forecast-jobs.ts
+  s_f12c89b8214e44::t_0a07d6d5e8f0f2 2,5,7,9,13-16,19,22,53-57,59,61-74
+packages/forecast/src/service/forecast-worker-runner.ts
+  s_f12c89b8214e44::t_b208f989e739e0 2,11,39-44,46-50
+packages/forecast/src/service/pace-refit-runner.ts
+  s_f12c89b8214e44::t_5f8e3762e92fed 43-51,71-76,81-86,141-146,150,154
+packages/forecast/src/service/service.ts
+  s_f12c89b8214e44::t_a3404271463a5d 238-239,245,510,528,533-538,544
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "10cf4cedf7d8a8541905d876ef063f576b5cbf62",
+  "prompts": {},
+  "sessions": {
+    "s_e03e5096e35722": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b886cb59-f50d-48b9-bd2b-6058a56293a4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_f12c89b8214e44": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1d7c809c-cd09-4413-983d-df82df1ae2b6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
