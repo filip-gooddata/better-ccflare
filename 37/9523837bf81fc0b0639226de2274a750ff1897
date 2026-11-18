@@ -1,0 +1,19 @@
+packages/proxy/src/__tests__/gate-every-attempt.test.ts
+  s_fbce0130a2436f::t_872257b8fc69cc 89-92,225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "379523837bf81fc0b0639226de2274a750ff1897",
+  "prompts": {},
+  "sessions": {
+    "s_fbce0130a2436f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1eed5-f566-70d1-a880-07d8cc227944",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
