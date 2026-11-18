@@ -1,0 +1,31 @@
+packages/forecast/src/engine/pace/__tests__/nested.test.ts
+  s_67b37af76c8560::t_550f7ab2cf17ef 2-10,137,144,149,151-152,154,167,170-172,202-376
+packages/forecast/src/engine/pace/fit.ts
+  s_8234213d49cbfc::t_d9382feec94b9e 237-242,246,253,274-281,289,295,823-824,848-850
+packages/forecast/src/engine/pace/grammar.ts
+  s_8234213d49cbfc::t_ea4178f21a3b3d 74-77,82,85-88,91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "46a6ee05886df346db7e2908e14086b9ff50168b",
+  "prompts": {},
+  "sessions": {
+    "s_67b37af76c8560": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8c381f6c-dcb8-4c76-b3c0-73972ccc568f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_8234213d49cbfc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee67-1f38-7812-9af5-f579ff7444a2",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
