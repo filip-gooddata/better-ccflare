@@ -1,0 +1,19 @@
+packages/forecast/src/engine/plan-job.ts
+  s_5a721bea942601::t_3a3bcd753680c1 86-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "be02ed538557f3be8fb2079f09ab0ff16c12ca98",
+  "prompts": {},
+  "sessions": {
+    "s_5a721bea942601": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee66-d454-7e73-89d6-e112297d15f0",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
