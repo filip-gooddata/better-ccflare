@@ -1,0 +1,19 @@
+packages/http-api/src/handlers/__tests__/account-reload-usage-hold.test.ts
+  s_6a58ea08aa1af4::t_a5c57f05376091 7-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ede08f28b1231d0193d4e75eec04a4a3ae41aad3",
+  "prompts": {},
+  "sessions": {
+    "s_6a58ea08aa1af4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ef37-5276-7660-9168-fcff7799e4a9",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
