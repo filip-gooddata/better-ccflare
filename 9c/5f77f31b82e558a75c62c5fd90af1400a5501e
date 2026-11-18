@@ -1,0 +1,49 @@
+apps/server/src/strategy.test.ts
+  s_e03e5096e35722::t_286a218d10f819 89-90,415,490,501-517
+packages/config/src/forecast-settings.test.ts
+  s_f12c89b8214e44::t_f5eb3f22b9d8b8 78,297-367
+packages/forecast/src/contract/__tests__/generate.ts
+  s_1381a9b418adca::t_ea533308b0acb8 2,76,78
+packages/forecast/src/contract/__tests__/levels.test.ts
+  s_f12c89b8214e44::t_954b0ecdb7a41d 1-76
+packages/forecast/src/contract/__tests__/validate.test.ts
+  s_f12c89b8214e44::t_ebc960df97260b 4-8,36-51,54
+packages/forecast/src/engine/__tests__/engine.test.ts
+  s_1381a9b418adca::t_a16c9c30416aaf 2-5,198-222
+packages/http-api/src/__tests__/router-config-strategy.test.ts
+  s_1381a9b418adca::t_2976164c190b68 85-88
+packages/http-api/src/__tests__/router-forecast.test.ts
+  s_1381a9b418adca::t_034d41be456466 272-275
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9c5f77f31b82e558a75c62c5fd90af1400a5501e",
+  "prompts": {},
+  "sessions": {
+    "s_1381a9b418adca": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6d7298f5-9638-40e0-b682-e837067504c7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_e03e5096e35722": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b886cb59-f50d-48b9-bd2b-6058a56293a4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_f12c89b8214e44": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1d7c809c-cd09-4413-983d-df82df1ae2b6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
