@@ -1,0 +1,39 @@
+packages/http-common/src/headers.ts
+  s_8eec4ca8a069d8::t_1437989cc712f8 18-58
+packages/proxy/src/__tests__/auto-refresh-limit-refusal-not-counted.test.ts
+  s_402751a8cb1611::t_204f7132e5b594 305-347
+packages/proxy/src/__tests__/local-429-marker-provenance.test.ts
+  s_8eec4ca8a069d8::t_faa296277487bf 1-302
+packages/proxy/src/auto-refresh-scheduler.ts
+  s_402751a8cb1611::t_7bba80510c6492 79-82,87
+packages/proxy/src/handlers/__tests__/rank-full-limit-answers.test.ts
+  s_8eec4ca8a069d8::t_0b61a29ce005d5 1-174
+packages/proxy/src/handlers/limit-response.ts
+  s_402751a8cb1611::t_13532ed97f4d33 2-6,53-58,115-118,181-185,290-291,295,327-328,336
+packages/proxy/src/handlers/proxy-operations.ts
+  s_402751a8cb1611::t_f5aabc888f483c 20-21,42,1365-1367,1374,1527-1584,1590-1596,1612-1632,1634,1636,1638,1643,1652,1655-1661,1858-1862
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e70a2ada85bfd891eaa81ff1c8296a58256724e4",
+  "prompts": {},
+  "sessions": {
+    "s_402751a8cb1611": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7f20581e-4665-405a-9dc0-e05cc3889ff7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_8eec4ca8a069d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "377fa8a6-9ed9-48f2-8f8a-91da4576fa67",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
