@@ -1,0 +1,31 @@
+packages/proxy/src/__tests__/all-limited-forward.test.ts
+  s_7ef1a76e5b1700::t_83c688a322be00 537-541
+packages/proxy/src/__tests__/full-account-local-429.test.ts
+  s_cd54692be2d53f::t_6bb8f748a506d3 468-470,488,503
+packages/proxy/src/__tests__/family-refusal-e2e.test.ts
+  s_7ef1a76e5b1700::t_1b3fdd8084ddae 27,454-456,591-594
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "95d6aa8ce83e2ba7690784609f92b73893aebe48",
+  "prompts": {},
+  "sessions": {
+    "s_7ef1a76e5b1700": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8412b1f9-a76d-4dcd-89da-3889d0d5300a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_cd54692be2d53f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "69c57d6f-0eb6-4bb6-bb77-d9830618cc68",
+        "model": "unknown"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
