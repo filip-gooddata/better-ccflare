@@ -1,0 +1,35 @@
+apps/server/src/server.ts
+  s_b7d2ddca2d0a06::t_a01354d789beeb 58,2287-2294
+packages/providers/src/usage-fetcher.ts
+  s_2ca48c1f274e02::t_3df572abaf33de 156-162,1229-1235,1509-1510,1948-2011,2174-2175
+packages/proxy/src/handlers/__tests__/account-selector-first-reading.test.ts
+  s_2ca48c1f274e02::t_6f881935345ccd 1-148
+packages/proxy/src/handlers/account-selector.ts
+  s_b7d2ddca2d0a06::t_5ea76d415db7e4 14,577-627,667-677
+packages/providers/src/__tests__/usage-cache-first-reading.test.ts
+  s_b7d2ddca2d0a06::t_9911c86796a5a6 1-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3a29f4d9242fd5a933df12a8cfede4a9362a0d90",
+  "prompts": {},
+  "sessions": {
+    "s_2ca48c1f274e02": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20949-406f-7050-94dd-df207e645563",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_b7d2ddca2d0a06": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ae8cfeb8-da29-4b44-8086-9859b6c7a400",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
