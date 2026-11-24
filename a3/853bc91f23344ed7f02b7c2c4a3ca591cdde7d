@@ -1,0 +1,27 @@
+docs/routing-architecture.md
+  s_cf8f0f3882e109::t_c2499846712e62 434,437,440
+packages/forecast/src/service/__tests__/log-lines.test.ts
+  s_cf8f0f3882e109::t_d439a5da563523 505,508,522,525,528-529,534-535,537,551,554
+packages/forecast/src/service/__tests__/service.test.ts
+  s_cf8f0f3882e109::t_4b9f1a7cbff716 2744-2747,2752,2762,2768-2769,2774-2840
+packages/forecast/src/service/log-lines.ts
+  s_cf8f0f3882e109::t_c0e1f2ce1f5078 265-266,272-276,292
+packages/forecast/src/service/service.ts
+  s_cf8f0f3882e109::t_004307ed558893 284-290,430-431,460-463,523,535-536,559
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a3853bc91f23344ed7f02b7c2c4a3ca591cdde7d",
+  "prompts": {},
+  "sessions": {
+    "s_cf8f0f3882e109": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20cb0-83c7-7662-ada3-94e3f1b5c046",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
