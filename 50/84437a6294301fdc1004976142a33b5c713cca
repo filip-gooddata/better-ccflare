@@ -1,31 +1,26 @@
-packages/forecast/src/engine/__tests__/inputs.test.ts
-  s_b7d2ddca2d0a06::t_7c19689924c4b5 54-61
-packages/forecast/src/engine/engine.ts
-  s_5f0248ebe21230::t_1fe61bd743ef88 53,392-393,403-406,411
-packages/forecast/src/engine/model.ts
-  s_1e28e6c6747a58::t_59dee7984023f9 125-130
-packages/forecast/src/pace-export/__tests__/export.test.ts
-  s_b7d2ddca2d0a06::t_0037972b11ac25 252-257
-packages/forecast/src/pace-export/export.ts
-  s_5f0248ebe21230::t_576baa00ed6d34 59-60,64,66,74-78,85,88,92,97,113,124
-packages/forecast/src/service/__tests__/log-lines.test.ts
-  s_b7d2ddca2d0a06::t_4c8442c511c24b 262-284
-  s_cf8f0f3882e109::t_d439a5da563523 505,508,522,525,528-529,534-535,537,551,554
-packages/forecast/src/service/__tests__/service.test.ts
-  s_b7d2ddca2d0a06::t_35709ede808eb4 2484-2489
-  s_cf8f0f3882e109::t_4b9f1a7cbff716 2744-2747,2752,2762,2768-2769,2774-2840
 packages/forecast/src/service/log-lines.ts
   s_1e28e6c6747a58::t_8cb9ebc7d71057 7,206,227,231-243
-  s_cf8f0f3882e109::t_c0e1f2ce1f5078 265-266,272-276,292
+packages/forecast/src/engine/model.ts
+  s_1e28e6c6747a58::t_59dee7984023f9 125-130
+packages/forecast/src/engine/__tests__/inputs.test.ts
+  s_b7d2ddca2d0a06::t_7c19689924c4b5 54-61
+packages/forecast/src/pace-export/export.ts
+  s_5f0248ebe21230::t_576baa00ed6d34 59-60,64,66,74-78,85,88,92,97,113,124
+packages/forecast/src/service/__tests__/service.test.ts
+  s_b7d2ddca2d0a06::t_35709ede808eb4 2484-2489
+packages/forecast/src/service/__tests__/log-lines.test.ts
+  s_b7d2ddca2d0a06::t_4c8442c511c24b 262-284
+packages/forecast/src/pace-export/__tests__/export.test.ts
+  s_b7d2ddca2d0a06::t_0037972b11ac25 252-257
+packages/forecast/src/engine/engine.ts
+  s_5f0248ebe21230::t_1fe61bd743ef88 53,392-393,403-406,411
 docs/routing-architecture.md
-  s_cf8f0f3882e109::t_c2499846712e62 434,437,440
-packages/forecast/src/service/service.ts
-  s_cf8f0f3882e109::t_004307ed558893 284-290,430-431,460-463,523,535-536,559
+  s_b7d2ddca2d0a06::t_98016974f050f2 442-443
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.5",
-  "base_commit_sha": "819cb5fffd894f3f09dde5519ad43454c185401b",
+  "base_commit_sha": "5084437a6294301fdc1004976142a33b5c713cca",
   "prompts": {},
   "sessions": {
     "s_1e28e6c6747a58": {
@@ -49,14 +44,6 @@ packages/forecast/src/service/service.ts
         "tool": "claude",
         "id": "ae8cfeb8-da29-4b44-8086-9859b6c7a400",
         "model": "claude-opus-5-5"
-      },
-      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
-    },
-    "s_cf8f0f3882e109": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a20cb0-83c7-7662-ada3-94e3f1b5c046",
-        "model": "gpt-6-luna"
       },
       "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
     }
