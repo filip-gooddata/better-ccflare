@@ -17,6 +17,7 @@ packages/forecast/src/service/__tests__/service.test.ts
   s_e814f0f474a246::t_430443bc9af90c 2485,2785-2786
   s_b7d2ddca2d0a06::t_4d8ddf5908bf85 2397-2398,2470-2484,2486,2767-2784
   s_b7d2ddca2d0a06::t_728b64f2bec027 2886-2905
+  s_b7d2ddca2d0a06::t_01db488b8e3ffc 2906-2930
 packages/forecast/src/engine/model.ts
   s_1e28e6c6747a58::t_59dee7984023f9 125-130
 packages/forecast/src/engine/engine.ts
@@ -26,6 +27,7 @@ packages/forecast/src/engine/__tests__/inputs.test.ts
 packages/forecast/src/service/service.ts
   s_b7d2ddca2d0a06::t_da781ac5a34132 56,460-463,500-501,528-529
   s_b7d2ddca2d0a06::t_4fd8cff8bc2230 807-810
+  s_b7d2ddca2d0a06::t_87b31b146d4a50 799-804
 ---
 {
   "schema_version": "authorship/3.0.0",
