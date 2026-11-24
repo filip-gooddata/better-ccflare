@@ -1,0 +1,25 @@
+packages/forecast/src/engine/__tests__/engine.test.ts
+  s_784842b857bd1b::t_25823181a45e1d 216-239,241-257,259-264,267-269
+packages/forecast/src/engine/__tests__/window-instance.test.ts
+  s_784842b857bd1b::t_20d7125699995f 198-212
+packages/forecast/src/engine/__tests__/inputs.test.ts
+  s_784842b857bd1b::t_55687b9c2c1788 43-53,55-61,63-68,70-84,86-90
+packages/forecast/src/engine/__tests__/pace-wire.test.ts
+  s_784842b857bd1b::t_05c1733556f98c 137-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "96c23f316e8d4d2f72191672c9178d1a33c46e8f",
+  "prompts": {},
+  "sessions": {
+    "s_784842b857bd1b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20caa-2a02-7181-b995-cbe17b6da6a9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
