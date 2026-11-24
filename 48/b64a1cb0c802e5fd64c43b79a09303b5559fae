@@ -3,23 +3,23 @@ apps/server/src/server.ts
 packages/providers/src/__tests__/usage-cache-first-reading.test.ts
   s_b7d2ddca2d0a06::t_9911c86796a5a6 1-147
 packages/proxy/src/handlers/account-selector.ts
-  s_b7d2ddca2d0a06::t_5ea76d415db7e4 14,41,578-666,673-677,681,686-687,713-715,1410,1421,1451,1460,1462,1467
-  s_a0da1288148d63::t_7a2fe591601c59 1720,1723-1724,1727,1745,1748-1752
-  s_72833ea11709df::t_6ce786396f1340 1744
-  s_76acc2ec17d6eb::t_293d31b7452287 717,733,749,777-782,794-805,1128-1133,1382-1409,1411-1420,1423-1450,1452-1459,1461,1463-1466,1468-1486,1584,1700,1705,1708,1711,1725-1726,1757-1761
-  s_7ef1a76e5b1700::t_e2028c8a274847 1592,1694
-  s_83ed9a7197f871::t_966828758b06ce 1422,1697
-apps/server/src/server.test.ts
-  s_b7d2ddca2d0a06::t_ff6c283c4c5229 14,1063-1119,1180-1204
+  s_72833ea11709df::t_6ce786396f1340 1783
+  s_b7d2ddca2d0a06::t_5ea76d415db7e4 14,41,578-687,694-698,702,707-712,714-715,739-741,1431,1446,1481,1492,1494,1500
+  s_76acc2ec17d6eb::t_293d31b7452287 743,759,775,803,815-826,1149-1154,1403-1430,1432-1445,1448-1480,1482-1491,1493,1495-1499,1501-1524,1622,1738,1743,1746,1749,1763-1765,1797-1802
+  s_a0da1288148d63::t_7a2fe591601c59 1758,1761-1762,1766,1784,1787-1792
+  s_83ed9a7197f871::t_966828758b06ce 1447,1735
+  s_7ef1a76e5b1700::t_e2028c8a274847 1630,1732
+packages/proxy/src/handlers/__tests__/account-selector-first-reading.test.ts
+  s_2ca48c1f274e02::t_6f881935345ccd 1-495
 packages/providers/src/usage-fetcher.ts
   s_2ca48c1f274e02::t_3df572abaf33de 156-162,1229-1237,1511-1512,1950-2026,2189-2191
-packages/proxy/src/handlers/__tests__/account-selector-first-reading.test.ts
-  s_2ca48c1f274e02::t_6f881935345ccd 1-432
+apps/server/src/server.test.ts
+  s_b7d2ddca2d0a06::t_ff6c283c4c5229 14,1063-1119,1180-1204
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.5",
-  "base_commit_sha": "91349484259dcddb576ccfac976ebefaca9164e2",
+  "base_commit_sha": "48b64a1cb0c802e5fd64c43b79a09303b5559fae",
   "prompts": {},
   "sessions": {
     "s_2ca48c1f274e02": {
