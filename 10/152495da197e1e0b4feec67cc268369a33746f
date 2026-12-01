@@ -1,0 +1,33 @@
+apps/server/src/forecast-wiring.test.ts
+  s_149d3571551bfd::t_586f36e1808859 519-539
+apps/server/src/forecast-wiring.ts
+  s_149d3571551bfd::t_796389ebc94bce 64-70,77,214,221-222,249
+packages/forecast/src/engine/__tests__/engine-plan-worker.test.ts
+  s_149d3571551bfd::t_ece280524e4c5a 117-167
+packages/forecast/src/engine/expected-demand.ts
+  s_149d3571551bfd::t_dcc5724d1bae69 1-6,17,20-26,30,33,38-40,43-55,78-97
+packages/forecast/src/engine/plan-job.ts
+  s_149d3571551bfd::t_31bf3562eaecde 6-7,33-36,45,49-50,109,131
+packages/forecast/src/service/service.ts
+  s_149d3571551bfd::t_c9e05a5d4c75d1 427
+packages/forecast/src/types.ts
+  s_149d3571551bfd::t_8c662a50c0ed78 105-106
+packages/providers/src/usage-fetcher.ts
+  s_149d3571551bfd::t_c1e3a81769ccc9 1914-1920,1935
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "10152495da197e1e0b4feec67cc268369a33746f",
+  "prompts": {},
+  "sessions": {
+    "s_149d3571551bfd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231dc-3064-7f72-9e16-7ea6c6475d64",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
