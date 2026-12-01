@@ -1,0 +1,35 @@
+packages/forecast/src/contract/__tests__/validate.test.ts
+  s_149d3571551bfd::t_12d75f29277d5b 571-604
+packages/forecast/src/contract/validate.ts
+  s_149d3571551bfd::t_116959f091415c 440-448
+packages/forecast/src/engine/__tests__/engine-plan-worker.test.ts
+  s_149d3571551bfd::t_ebe4ae13ed16f1 96,107-112
+packages/forecast/src/engine/__tests__/expected-demand-to-first-reset.test.ts
+  s_149d3571551bfd::t_1f136c44966dd2 5-12,14,23-26,39,45,65,74,83,91-176
+packages/forecast/src/engine/engine.ts
+  s_149d3571551bfd::t_8d0dceeec32fbf 404,412
+packages/forecast/src/engine/expected-demand.ts
+  s_149d3571551bfd::t_908c67ba63ddec 1,5,9-18,20,23-24,28-33,54
+packages/forecast/src/engine/plan-job.ts
+  s_149d3571551bfd::t_71cee6f2cb9a82 6-7,73,126
+packages/forecast/src/engine/response.ts
+  s_149d3571551bfd::t_c9ddd20268b6b9 8,20,74,85,93,96,98-100
+packages/forecast/src/types.ts
+  s_149d3571551bfd::t_ba4c2cda8b26f7 492-501,504,519
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fc268327b102f75cba7102cf7cccfd8f67ce98b4",
+  "prompts": {},
+  "sessions": {
+    "s_149d3571551bfd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231dc-3064-7f72-9e16-7ea6c6475d64",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
