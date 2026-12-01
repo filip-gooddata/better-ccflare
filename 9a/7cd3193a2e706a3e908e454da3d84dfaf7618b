@@ -1,0 +1,43 @@
+packages/forecast/src/contract/__tests__/validate.test.ts
+  s_0a5ca99b2f0644::t_85903b9ea7ce7c 537-570
+packages/forecast/src/contract/validate.ts
+  s_0a5ca99b2f0644::t_9fb4f206d25901 1,440-459
+packages/forecast/src/engine/__tests__/expected-demand-to-first-reset.test.ts
+  s_0a5ca99b2f0644::t_4ec07d2dbca1fd 1-80
+packages/forecast/src/engine/horizon.ts
+  s_0a5ca99b2f0644::t_2f9d34a1de1051 8-17
+packages/forecast/src/engine/response.ts
+  s_0a5ca99b2f0644::t_5a5954c2b5e8ee 16,18-19,26,93-95,109-143
+packages/forecast/src/engine/simulate.ts
+  s_0a5ca99b2f0644::t_d4204b8d53d1a6 10,82-83,639-641
+packages/forecast/src/engine/stops.ts
+  s_0a5ca99b2f0644::t_dbed612a0883ce 75,98
+packages/forecast/src/service/__tests__/log-lines.test.ts
+  s_0a5ca99b2f0644::t_db5b3ee262b6d0 479,490,493,510,514,527,539
+packages/forecast/src/service/__tests__/service.test.ts
+  s_0a5ca99b2f0644::t_4ce4aa6bf5dc97 2795-2796,2819,2825-2826,2850-2851,2875,2889
+packages/forecast/src/service/log-lines.ts
+  s_0a5ca99b2f0644::t_f3ca622fdd8977 275-276,282,285,307-310
+packages/forecast/src/service/service.ts
+  s_0a5ca99b2f0644::t_8a3fe46d932817 476-483
+packages/forecast/src/types.ts
+  s_0a5ca99b2f0644::t_05bd48b6a39baf 492-496,510
+packages/proxy/src/handlers/__tests__/account-selector-first-reading.test.ts
+  s_0a5ca99b2f0644::t_d71b125e2f889f 215-240
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9a7cd3193a2e706a3e908e454da3d84dfaf7618b",
+  "prompts": {},
+  "sessions": {
+    "s_0a5ca99b2f0644": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23152-2399-7cd2-9676-52c6ac6633d2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
