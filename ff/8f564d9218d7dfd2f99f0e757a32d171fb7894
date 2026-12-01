@@ -1,0 +1,33 @@
+apps/server/src/forecast-wiring.test.ts
+  s_149d3571551bfd::t_2748ef738b2f42 15,23,45,60-63,71,260,274,825-921
+apps/server/src/forecast-wiring.ts
+  s_149d3571551bfd::t_bdb8435c2bf034 70-73,210,217,339,341-350
+packages/forecast/src/engine/__tests__/engine-plan-worker.test.ts
+  s_149d3571551bfd::t_06779566d40028 129-133
+packages/forecast/src/engine/expected-demand.ts
+  s_149d3571551bfd::t_50ba2325e3ff34 83-85
+packages/forecast/src/engine/plan-job.ts
+  s_149d3571551bfd::t_85aaf441334803 46
+packages/forecast/src/service/service.ts
+  s_149d3571551bfd::t_4c1c70130d4f48 140-141,397,443
+packages/forecast/src/types.ts
+  s_149d3571551bfd::t_eef89b788503fc 213-215
+packages/providers/src/usage-fetcher.ts
+  s_149d3571551bfd::t_322fb1cf18c0c3 1177-1178,1919-1922,1930-1942
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ff8f564d9218d7dfd2f99f0e757a32d171fb7894",
+  "prompts": {},
+  "sessions": {
+    "s_149d3571551bfd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231dc-3064-7f72-9e16-7ea6c6475d64",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
