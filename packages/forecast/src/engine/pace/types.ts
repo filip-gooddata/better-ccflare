@@ -120,7 +120,7 @@ export interface PaceCandidate {
 	workdays?: boolean;
 }
 
-/** An established hour cell: band x target day type x origin hour; m = exp(coef * (clip(x, lo, hi) - mean) / sd). */
+/** An established hour cell: band x target day type x origin hour; raw m = exp(coef * (clip(x, lo, hi) - mean) / sd). */
 export interface PaceCellFit {
 	dayType: PaceDayTypeName;
 	hour: number;
@@ -137,6 +137,8 @@ export interface PaceCellFit {
 }
 
 export interface PaceBandFit {
+	/** Validated share of a slowdown in demand units. Absent in older fits. */
+	slowdownWeight?: number;
 	band: string;
 	feature: PaceCandidate | null;
 	/** Blocked-CV gain of the feature over no feature, in standard errors, and the independent units behind it. */

@@ -20,6 +20,7 @@ import {
 	type SpanSums,
 } from "./grammar";
 import { type BandRows, bandRows, kernelW, unitOf } from "./rows";
+import { paceLog, SlowdownEvidence } from "./slowdown";
 import { bh, ridge, signFlipP } from "./stats";
 import type {
 	PaceBandFit,
@@ -319,6 +320,11 @@ export function fitPaceModel(
 		};
 	});
 
+	// For calibration, replay each week against only earlier history.
+	const replay = weeks.map((week) => {
+		const [lo] = support.get(week) as [number, number];
+		return { week, lo, P: sums(profile((d) => d < lo)) };
+	});
 	const bands: PaceBandFit[] = [];
 	const belowFloor: PaceFitState["belowFloor"] = [];
 	let cellsEstablished = 0;
@@ -334,6 +340,7 @@ export function fitPaceModel(
 			floor,
 			names,
 			scoreFolds,
+			replay,
 			censoredDays,
 		);
 		bands.push(res.fit);
@@ -408,6 +415,7 @@ function fitBand(
 	floor: number,
 	names: string[],
 	scoreFolds: ScoreFold[],
+	replay: (Fold & { lo: number })[],
 	censoredDays: Int32Array,
 ): {
 	fit: PaceBandFit;
@@ -710,13 +718,13 @@ function fitBand(
 				});
 	}
 	// Out-of-fold loss of the SERVED band, as applyPace serves it: a test row's
-	// prediction is the multiplier exponent coef * (clip(x) - mean) / sd (no
+	// raw prediction is the multiplier exponent coef * (clip(x) - mean) / sd (no
 	// intercept) of the cell (target group, origin hour) refitted on the fold's
 	// training rows at the cell's lambda (scoring folds: baseline and training
 	// rows clear of every day the held-out week's targets touch); the plain line (0) when the band has no
 	// feature, the cell is not served, the feature is missing or the fold is too
 	// small. A test row whose target touches a day with any censored bucket is
-	// not scored (R3-3). Summed per ISO week (the held-out fold).
+	// not scored (R3-3). Slowdown weights use only completed earlier weeks. Summed per ISO week (the held-out fold).
 	const oof = new Map<number, number>();
 	const served = new Map<number, number>();
 	if (feature)
@@ -736,6 +744,56 @@ function fitBand(
 				c.ks.push(q);
 				c.w.push(w);
 			}
+	// Replay the selected feature and regularization for each cell. The
+	// outer nested fit excludes its test days through PX in both columns.
+	const evidence = new SlowdownEvidence();
+	if (feature) {
+		for (const f of replay) {
+			const x = column(feature, f.P);
+			const y = new Float64Array(R.n);
+			for (let q = 0; q < R.n; q++)
+				y[q] = lr(f.P, R.a[q] as number, R.b[q] as number);
+			for (const [key, cr] of cellRows) {
+				const tr: number[] = [];
+				const tw: number[] = [];
+				const held: number[] = [];
+				cr.ks.forEach((q, i) => {
+					if (!Number.isFinite(x[q]) || !Number.isFinite(y[q])) return;
+					const a = R.a[q] as number;
+					const b = R.b[q] as number;
+					if ((cal.dayIdx[b - 1] as number) < f.lo) {
+						tr.push(q);
+						tw.push(cr.w[i] as number);
+					} else if (
+						R.week[q] === f.week &&
+						Math.round((R.minute[q] as number) / 60) % 24 === key % 24 &&
+						!targetCensored(cal, censoredDays, a, b)
+					)
+						held.push(i);
+				});
+				if (tr.length < MIN_TRAIN || !held.length) continue;
+				const model = fitRidge(y, [x], tr, tw, served.get(key) as number);
+
+				for (const i of held) {
+					const q = cr.ks[i] as number;
+					const a = R.a[q] as number;
+					const b = R.b[q] as number;
+					const endWeek = (
+						cal.days[cal.dayIdx[b - 1] as number] as { week: number }
+					).week;
+					const baseline = (f.P.PB[b] as number) - (f.P.PB[a] as number);
+					const actual = (f.P.PU[b] as number) - (f.P.PU[a] as number);
+					evidence.add(
+						{ week: f.week, endWeek, start: a, end: b },
+						baseline,
+						actual,
+						predict(model, [x], q) - model.y0,
+						cr.w[i] as number,
+					);
+				}
+			}
+		}
+	}
 	for (const f of scoreFolds) {
 		// targets and feature against this fold's baseline; training rows touch no day of [lo, hi]
 		const y = new Float64Array(R.n);
@@ -777,6 +835,7 @@ function fitBand(
 			return r;
 		};
 		const u = -1 - f.week;
+		const slowdownWeight = evidence.weight(f.week);
 		for (let q = 0; q < R.n; q++) {
 			if (!test[q]) continue;
 			if (targetCensored(cal, censoredDays, R.a[q] as number, R.b[q] as number))
@@ -797,6 +856,7 @@ function fitBand(
 					yhat =
 						((r.coef[0] as number) * (xc - (r.mean[0] as number))) /
 						(r.sd[0] as number);
+					yhat = paceLog(yhat, slowdownWeight);
 				}
 			}
 			oof.set(u, (oof.get(u) ?? 0) + (yv - yhat) ** 2);
@@ -805,6 +865,7 @@ function fitBand(
 	return {
 		fit: {
 			band: id,
+			slowdownWeight: evidence.weight(),
 			feature,
 			gainSE: feature && step ? step.gain / step.se : null,
 			units: feature && step ? step.n : null,
@@ -880,7 +941,10 @@ export function nestedOof(
 					const x = c ? ctx.value(feature, P, R.o[q] as number, a, b) : NaN;
 					if (c && !Number.isNaN(x)) {
 						const xc = Math.min(c.hi, Math.max(c.lo, x));
-						yhat = (c.coef * (xc - c.mean)) / c.sd;
+						yhat = paceLog(
+							(c.coef * (xc - c.mean)) / c.sd,
+							band.slowdownWeight,
+						);
 					}
 				}
 				sum += (yv - yhat) ** 2;

@@ -228,7 +228,13 @@ export class GrammarContext {
 			return ((p[b] as number) - (p[a] as number)) / (b - a);
 		}
 		const sp = this.span(c, o, a, b);
-		return sp ? lr(P, sp[0], sp[1]) : Number.NaN;
+		if (!sp) return Number.NaN;
+		// With no activity, the current rolling ratio is entirely determined
+		// by the smoothing constant and the baseline. Abstain in both fit
+		// and prediction. Lagged observations and zero targets remain valid.
+		if (c.family === "R" && c.end === 0 && P.PU[sp[0]] === P.PU[sp[1]])
+			return Number.NaN;
+		return lr(P, sp[0], sp[1]);
 	}
 }
 
