@@ -784,7 +784,7 @@ function fitBand(
 					const baseline = (f.P.PB[b] as number) - (f.P.PB[a] as number);
 					const actual = (f.P.PU[b] as number) - (f.P.PU[a] as number);
 					evidence.add(
-						endWeek,
+						{ week: f.week, endWeek, start: a, end: b },
 						baseline,
 						actual,
 						predict(model, [x], q) - model.y0,
