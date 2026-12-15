@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+import { applyPace } from "../apply";
 import { type FitOptions, fitPaceModel, nestedOof } from "../fit";
 import { lr, prefix, type SpanSums } from "../grammar";
 import type {
@@ -345,6 +346,7 @@ describe("nested scorer: established-cell prediction (hand-checked)", () => {
 							? {
 									...band,
 									feature: r12,
+									slowdownWeight: 0.5,
 									cells: [
 										{
 											dayType: name as PaceBandFit["cells"][number]["dayType"],
@@ -365,10 +367,16 @@ describe("nested scorer: established-cell prediction (hand-checked)", () => {
 				);
 				return { ...state, baseline, bands };
 			};
+			const model = controlled(s, at(14, 0), ONE_GROUP);
+			expect(applyPace(model, s, at(13, 3), true).bands[0]?.m).toBeCloseTo(
+				(1 + Math.exp(-0.15)) / 2,
+				12,
+			);
 			const r = nestedOof(s, at(14, 0), ONE_GROUP, controlled);
-			// 7 days x 2 origins per held-out week
+			// Half of the predicted reduction, 7 days x 2 origins per held-out week
 			expect(r.units.length).toBe(2);
-			for (const l of r.loss) expect(l).toBeCloseTo(14 * 0.15 ** 2, 9);
+			for (const l of r.loss)
+				expect(l).toBeCloseTo(14 * Math.log((1 + Math.exp(-0.15)) / 2) ** 2, 9);
 		},
 		LONG,
 	);

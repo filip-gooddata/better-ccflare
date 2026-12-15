@@ -7,13 +7,14 @@ import {
 	prefix,
 	type SpanSums,
 } from "./grammar";
+import { paceLog } from "./slowdown";
 import type { PaceFitState, PaceNow, PaceSeries } from "./types";
 
 /**
  * Applies a fitted state at `now` (sandbox mech.ts e4Bands / model3b.ts e4Bands3):
  * per band, the hour cell of the target's day type and the origin hour; the
  * selected feature from the series before now against the state's baseline,
- * clipped to the cell's training range; m = exp(coef * (clip(x) - mean) / sd).
+ * clipped to the cell's training range; blend predicted reductions with the historical baseline.
  * A band without an established cell or with a censored or missing feature is a plain line.
  */
 export function applyPace(
@@ -63,7 +64,9 @@ export function applyPace(
 		out.bands[k] = {
 			band: band.id,
 			centreMin: band.centreMin,
-			m: Math.exp((cell.coef * (xc - cell.mean)) / cell.sd),
+			m: Math.exp(
+				paceLog((cell.coef * (xc - cell.mean)) / cell.sd, fit.slowdownWeight),
+			),
 			feature: c.id,
 			ratio: c.family === "T" ? x : Math.exp(x),
 			coef: cell.coef,

@@ -56,6 +56,21 @@ describe("fitPaceModel", () => {
 	};
 
 	test(
+		"an idle rolling window leaves the historical forecast intact until demand resumes",
+		() => {
+			const { s, state } = plantedFit();
+			const idle = structuredClone(s);
+			const end = 37 * DAY_BUCKETS + 12 * 12;
+			idle.units.fill(0, 37 * DAY_BUCKETS, end);
+			const predict = () => applyPace(state, idle, at(37, 12), true).bands[0];
+			expect(predict()?.m).toBe(1);
+			idle.units[end - 1] = 5;
+			expect(predict()?.m).toBeLessThan(1);
+		},
+		LONG,
+	);
+
+	test(
 		"2. a planted predictor is selected and m is about 2 at 0-2 h",
 		() => {
 			const { s, state } = plantedFit();
