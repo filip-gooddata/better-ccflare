@@ -1,0 +1,37 @@
+packages/forecast/src/engine/pace/__tests__/nested.test.ts
+  s_75c442831d1fc8::t_94cc74fd02c85c 2,349,370-374,376,378-379
+packages/forecast/src/engine/pace/__tests__/slowdown.test.ts
+  s_75c442831d1fc8::t_cecebd9f5b8c72 1-33
+packages/forecast/src/engine/pace/apply.ts
+  s_126b74fc899851::t_f4ded7adcbb31e 10,17,67-69
+packages/forecast/src/engine/pace/fit.ts
+  s_126b74fc899851::t_e3e3ba85520667 23,323-327,343,418,721,727,747-796,838,859,868,944-947
+packages/forecast/src/engine/pace/slowdown.ts
+  s_126b74fc899851::t_7782f99c869991 1-63
+packages/forecast/src/engine/pace/types.ts
+  s_75c442831d1fc8::t_2f5e2b050d49d3 123,140-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3a0a7578308704d5c69960d8db40cc9f9e18120b",
+  "prompts": {},
+  "sessions": {
+    "s_126b74fc899851": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27453-a186-7273-9979-214f663fc5e1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_75c442831d1fc8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278e9-d242-7023-9738-d4a68642d33b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
