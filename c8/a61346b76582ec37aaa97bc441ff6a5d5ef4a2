@@ -1,0 +1,29 @@
+packages/forecast/src/engine/pace/__tests__/fit.test.ts
+  s_d5dabed5eb3582::t_f7252685558305 58-72
+packages/forecast/src/engine/pace/grammar.ts
+  s_95f2f1f5db3c23::t_dd1a0b823e86fd 231-237
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c8a61346b76582ec37aaa97bc441ff6a5d5ef4a2",
+  "prompts": {},
+  "sessions": {
+    "s_95f2f1f5db3c23": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278e9-affe-7820-b103-7b84b9c3c0a8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_d5dabed5eb3582": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278ea-946d-76e1-bfd2-103479713d27",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
