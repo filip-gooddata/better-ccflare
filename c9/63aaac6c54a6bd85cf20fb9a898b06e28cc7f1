@@ -1,0 +1,31 @@
+packages/forecast/src/engine/pace/__tests__/slowdown.test.ts
+  s_0773377bdfd8dc::t_8d9397d9c97ddb 2-3,6-12,17-19,29-30,32,39-40,43-72
+packages/forecast/src/engine/pace/fit.ts
+  s_75c442831d1fc8::t_9efea34e15bed3 787
+packages/forecast/src/engine/pace/slowdown.ts
+  s_75c442831d1fc8::t_528ab5aa411c8e 7,9-14,28,37,45,49,51-52,58-59,62-69,74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c963aaac6c54a6bd85cf20fb9a898b06e28cc7f1",
+  "prompts": {},
+  "sessions": {
+    "s_0773377bdfd8dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27931-d209-7300-977b-3a6a1b68e6cb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    },
+    "s_75c442831d1fc8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278e9-d242-7023-9738-d4a68642d33b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
