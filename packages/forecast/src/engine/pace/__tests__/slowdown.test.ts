@@ -70,3 +70,34 @@ test("one missing bucket across Sunday and Monday cannot corroborate itself", ()
 		}
 	}
 });
+
+test("other weeks cannot turn duplicate credit for a Monday shortfall into a gain", () => {
+	const e = new SlowdownEvidence();
+	const add = (
+		week: number,
+		start: number,
+		drop: number,
+		actualDrop: number,
+		kernel = 1,
+	) => {
+		e.add(
+			{
+				week,
+				endWeek: Math.floor((start + 11) / 2016),
+				start,
+				end: start + 12,
+			},
+			12,
+			12 - actualDrop,
+			Math.log1p(-drop / 12),
+			kernel,
+		);
+	};
+	add(0, 288, 1.9, 0.48 * 1.9);
+	add(1, 8 * 288, 1.5, 0);
+	const monday = 21 * 288;
+	add(3, monday, 1, 1);
+	expect(e.weight()).toBe(0);
+	add(2, monday - 6, 1, 1, 5 / 6);
+	expect(e.weight()).toBe(0);
+});

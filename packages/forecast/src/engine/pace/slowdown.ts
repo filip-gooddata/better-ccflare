@@ -41,9 +41,16 @@ export class SlowdownEvidence {
 	}
 
 	weight(before = Number.POSITIVE_INFINITY): number {
-		const rows = this.samples
+		// Every target in a band has the same length. Take the earliest
+		// finishing disjoint windows, without consulting outcomes, so a
+		// single demand bucket cannot earn validation credit twice.
+		const rows: Observation[] = [];
+		for (const sample of this.samples
 			.filter((s) => s.endWeek < before)
-			.sort((a, b) => a.share - b.share);
+			.sort((a, b) => a.end - b.end)) {
+			if (sample.start >= (rows.at(-1)?.end ?? -Infinity)) rows.push(sample);
+		}
+		rows.sort((a, b) => a.share - b.share);
 		const weeks = new Set(rows.map((s) => s.week));
 		if (weeks.size < 2) return 0;
 		function median(training: Observation[]) {
