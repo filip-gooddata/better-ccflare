@@ -1,0 +1,21 @@
+packages/forecast/src/engine/pace/__tests__/slowdown.test.ts
+  s_3cd876be01c430::t_61fcfbd58b770f 73-103
+packages/forecast/src/engine/pace/slowdown.ts
+  s_3cd876be01c430::t_b99099ae13b5ab 44-48,50-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "badd48d945d49502f11ae89e9eb6544dd4018e2c",
+  "prompts": {},
+  "sessions": {
+    "s_3cd876be01c430": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2791e-ee77-7780-b265-0478e67171a8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Filip Kalný <filip.kalny@gooddata.com>"
+    }
+  }
+}
